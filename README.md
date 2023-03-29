@@ -17,3 +17,9 @@
   <li><a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28871.html">Instedit</a> (APX-10060 or APX-20060) or other compatible character set editor</li>
 <li>One ATARI Joystick</li>
 </ul>
+
+<h3>Using Mapmaker With Other Programs</h3>
+<p>Mapmaker is written in ATARI BASIC, with liberal use of machine language routines accessed by the USR function. In particular, Mapmaker uses page six of memory. Therefore, don't use Mapmaker with another program using page six. (If you're not fmiliar with the concept of pages in memory, you probably have nothing to worry about.)
+  
+<h2>Getting Started</h2>
+<h3>Duplicating The Files Onto Another Diskette</h3>
