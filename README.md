@@ -1,5 +1,11 @@
 <h1>Mapmaker</h1>
 
+<p>
+
+![mapmaker-screenshot](https://user-images.githubusercontent.com/3913623/228690592-ddad3967-08c7-4065-8e6c-3c78510818f2.png)
+
+</p>
+  
 <h2>Introduction</h2>
 
 <h3>Overview</h3>
