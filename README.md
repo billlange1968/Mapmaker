@@ -5,7 +5,7 @@
 ![mapmaker-screenshot](https://user-images.githubusercontent.com/3913623/228690592-ddad3967-08c7-4065-8e6c-3c78510818f2.png)
 
 </p>
-<i>When using Mapmaker with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use ATARI 400/800 with ATARI BASIC Version B.</i>
+<i>When using Mapmaker with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
   
 <h2>Introduction</h2>
 
