@@ -17,8 +17,8 @@
 <h3>Required Accessories</h3>
 <ul>
 <li>32K RAM</li>
-<li>ATARI 810 Disk Drive (or compatible)</li>
-<li>ATARI BASIC Language</li>
+<li>ATARI 810 Disk Drive</li>
+<li>ATARI BASIC Language Cartridge</li>
 </ul>
 
 <h3>Optional Accessories</h3>
