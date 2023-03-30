@@ -12,6 +12,7 @@
 <h2>Introduction</h2>
 
 <h3>Overview</h3>
+
 <p><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">Mapmaker</a> is an easy-to-use utility to help you create multiscreen displays using redefined, BASIC Graphics mode 2 characters. To create a map, you first define the dimensions of the total display area, and then you enter characters from the computer keyboard. Mapmaker acts as an easel upon which you can try out different combinations of shapes by displaying them on the screen. The program's fine scrolling feature allows smooth movement from one part of your map to another by using either a Joystick Controller or the directional arrows on the computer keyboard. Mapmaker comes with an all-purpose character set of map elements. However, you can use a separate character editor to create your own mapping characters and then produce an infinite variety of displays with Mapmaker. The program supports four character colors, plus a background color, and the package contains an easy-to-use facility for changing the playfield color registers. When you complete a map, the program saves your file on diskette.</p>
 
 <h3>Required Accessories</h3>
@@ -99,3 +100,7 @@
 <p>Ass you move the cursor around, notice how the cursor highlights the shape of individual map characters. This points out how a map is a set of redefined characters placed side by side. The concept is quite simple once you get used to it. Instead of letters on the screen, we have map characters --- trees, rivers, and mountains. The shapes are contained on a diskette file called ALLPRPS.SET, which loaded into the computer during PROGRAM INITIALIZATION.</p>
 
 <p>Now, let's see how these characters are put on the screen. Position the character in an open space. The cursor is now just a blinking square. Press the START key. The cursor stops blinking. Next, press the semicolon (;) key. Voila! A tree. Press the START key again. The tree stops blinking. Now press the equal sign (=) key. Presto! Two mountains. Move the cursor away. The mountains remain, but they are blue. We want gold mountains, so position the cursor on the mountains and press the START key again. You see by now that this tells Mapmaker you want to enter a new character at the cursor location. Before you press a key, press th ATARI logo (inverse video) key. Now press the "." key. The I (INVERSE video) indicator shows ON. Move the cursor away, and !Shazam! the mountains are gold. That's all there is to it. Plug in characters at will. To remove those mountains, enter a blank character by pressing the space bar. To learn more about character sets and colors, read the sections titled "Character Sets" and "Color Registers".</p>
+
+<h3>The Mapmaker Menu</h3>
+
+<p>Let's</p>
