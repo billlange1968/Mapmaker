@@ -3,6 +3,7 @@
 <p>
 
 ![mapmaker-screenshot](https://user-images.githubusercontent.com/3913623/228690592-ddad3967-08c7-4065-8e6c-3c78510818f2.png)
+  <strong>APX Mapmaker by Stephen W. Hall</strong>
 
 </p>
 <i>When using Mapmaker with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
@@ -65,6 +66,9 @@
 <p>Mapmaker than loads in your specified file and goes into EDIT mode.</p>
 
 <p>Responding C tells the computer to set up memory for a new map. The program ask you for the dimensions of the display area, measured in characters. Width can range from 22 to 128 characters and must be an even number (odd numbers are automatically rounded down). Height can reange from 13 to 255 characters. The only other limitation on height is that it can't exceed a value which, when multiplied by width, equals more than 4K (4096 bytes). On systems with 40K or more of computer memory, the maximum display area is 8K (8192 bytes). The computer will substitute legal values for any values entered that aren't within the acceptable ranges. If these legal values aren't adequate for your purposes, reconsider the layout of your map project.</p>
+
+![mapmaker-48-48-new-map](https://user-images.githubusercontent.com/3913623/228865430-c6634cfa-da74-40f4-8e96-643f098aaee1.png)
+<strong>New Blank 48x48 Map</strong>
 
 <p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. Mapmaker loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
   
