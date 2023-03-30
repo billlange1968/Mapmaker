@@ -128,14 +128,15 @@
 <p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Chen, Amy et al., <i><a href="https://archive.org/details/ataribooks-de-re-atari/mode/1up">De Re ATARI, ATARI Program Exchange</a></i> (APX-90008), 1981.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Crawford, Chris, <i>Source Code for Eastern Front (1941)</i>, ATARI Program Exchange (APX-20095), 1981.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Inman, Don and Kurt Inman, <i>The ATARI Assembler</i>, Reston Publishing Company Inc., 1981.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Lock, Robert, ed., <i>COMPUTE'S First Book of ATARI</i>, Small Systems Services, Inc., 1981.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Moore, Herb, Judy Lower and Bob Albrecht, <i>ATARI Sound and Graphics</i>, John Wiley & Sons, Inc., 1982.</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Poole, Lon, Martin McNiff & Steven Cook. <i>Your ATARI Computer</i>, Osborne/McGraw-Hill, 1982.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Crawford, Chris, <i><a href="https://archive.org/details/APXSourceCodeForEasternFront1941Rev2/mode/1up">Source Code for Eastern Front (1941)</a></i>, ATARI Program Exchange (APX-20095), 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Inman, Don and Kurt Inman, <i><a href="https://archive.org/details/ataribooks-the-atari-assembler/mode/1up">The ATARI Assembler</a></i>, Reston Publishing Company Inc., 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Lock, Robert, ed., <i><a href="https://archive.org/details/Computes_First_Book_of_Atari/mode/1up">COMPUTE'S First Book of ATARI</a></i>, Small Systems Services, Inc., 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Moore, Herb, Judy Lower and Bob Albrecht, <i><a href="https://archive.org/details/ataribooks-atari-sound-and-graphics/mode/1up">ATARI Sound and Graphics</a></i>, John Wiley & Sons, Inc., 1982.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Poole, Lon, Martin McNiff & Steven Cook. <i><a href="https://archive.org/details/ataribooks-your-atari-computer-xl-edition/mode/1up">Your ATARI Computer</a></i>, Osborne/McGraw-Hill, 1982.</p>
 
 <h2>Reference</h2>
 
+<a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">APX Mapmaker</a><br/>
 <a href="https://archive.org/details/APXMapmakerType5">APX Mapmaker Manual<a/><br/>
  
 
