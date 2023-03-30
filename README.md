@@ -127,7 +127,7 @@
 
 <p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;Chen, Amy et al., <i>De Re ATARI, ATARI Program Exchange</i> (APX-90008), 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Chen, Amy et al., <i><a href="https://archive.org/details/ataribooks-de-re-atari/mode/1up">De Re ATARI, ATARI Program Exchange</a></i> (APX-90008), 1981.</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Crawford, Chris, <i>Source Code for Eastern Front (1941)</i>, ATARI Program Exchange (APX-20095), 1981.</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Inman, Don and Kurt Inman, <i>The ATARI Assembler</i>, Reston Publishing Company Inc., 1981.</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Lock, Robert, ed., <i>COMPUTE'S First Book of ATARI</i>, Small Systems Services, Inc., 1981.</p>
