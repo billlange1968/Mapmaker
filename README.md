@@ -127,12 +127,12 @@
 
 <p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
 
-<p>Chen, Amy et al., De Re ATARI, ATARI Program Exchange (APX-90008), 1981.</p>
-<p>Crawford, Chris, Source Code for Easter Front (1941), ATARI Program Exchange (APX-20095), 1981.</p>
-<p>Inman, Don and Kurt Inman, The ATARI Assembler, Reston Publishing Company Inc., 1981.</p>
-<p>Lock, Robert, ed., COMPUTE'S First Book of ATARI, Small Systems Services, Inc., 1981.</p>
-<p>Moore, Herb, Judy Lower and Bob Albrecht, ATARI Sound and Graphics, John Wiley & Sons, Inc., 1982.</p>
-<p>Poole, Lon, Martin McNiff & Steven Cook. Your ATARI Computer, Osborne/McGraw-Hill, 1982.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Chen, Amy et al., <i>De Re ATARI, ATARI Program Exchange</i> (APX-90008), 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Crawford, Chris, <i>Source Code for Eastern Front (1941)</i>, ATARI Program Exchange (APX-20095), 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Inman, Don and Kurt Inman, <i>The ATARI Assembler</i>, Reston Publishing Company Inc., 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Lock, Robert, ed., <i>COMPUTE'S First Book of ATARI</i>, Small Systems Services, Inc., 1981.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Moore, Herb, Judy Lower and Bob Albrecht, <i>ATARI Sound and Graphics</i>, John Wiley & Sons, Inc., 1982.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Poole, Lon, Martin McNiff & Steven Cook. <i>Your ATARI Computer</i>, Osborne/McGraw-Hill, 1982.</p>
 
 <h2>Reference</h2>
 
