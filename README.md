@@ -157,9 +157,11 @@
  
 <p><i>Mapmaker</i> lets you make multiscreen displays using redefined GRAPHCIS 2 characters. Without <i>Mapmaker</>, to create such a display, you'd have to arduously prepare a string of character names which, when displayed through an appropriate display list, would result in the desired map appearing on the screen.</p>
  
- <p><i>Mapmaker</i> does not include a character set editor. There are a number of good text character editors on the market, including <i>Instedit</i>, available from APX. (See the section on "Character Sets" for a further discussion of character editors.) <i>Mapmaker</i> is equipped with an all-purpose mapping character set so that users without a character editor can still use the program. This character set is further described in the section titled "Character Sets". The map file included with the program demonstrates what can be done with <i>Mapmaker</i> using the all-purpose character set.</p>
+<p><i>Mapmaker</i> does not include a character set editor. There are a number of good text character editors on the market, including <i>Instedit</i>, available from APX. (See the section on "Character Sets" for a further discussion of character editors.) <i>Mapmaker</i> is equipped with an all-purpose mapping character set so that users without a character editor can still use the program. This character set is further described in the section titled "Character Sets". The map file included with the program demonstrates what can be done with <i>Mapmaker</i> using the all-purpose character set.</p>
  
+ <p><i>Mapmaker</i> was originally developed to facilitate the creation of maps to be used in simulations of historical conflicts, in other words, for wargames. Wargames designers using <i>Mapmaker</i> will be encouraged to improve the quality of graphics in professionally designed simulation games. Whether you're a professional simulation game designer, or are simply interested in getting the most personal enjoyment out of your ATARI Computer, you'll find using <i>Mapmaker</i> a pleasurable and rewarding experience.</p>
  
+<h3>Program Capabilities</h3>
 
 <h2>Bibliography</h2>
 
