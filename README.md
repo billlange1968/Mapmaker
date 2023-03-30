@@ -215,6 +215,16 @@
 
 <p>In addition to the ability to save and recall edited map files, <i>Mapmaker</i> contains several special functions, which you can access through the MENU. The options are described below.</p>
 
+<code>EDIT MAP</code>
+
+<p>Use this option to exit from the MENU and enter EDIT mode. The screen returns to the map display at the same location that was on the screen when you pressed the OPTION key.</p>
+
+<code>CHANGE FONT</code>
+
+<p>Use this option to load a different character set file. Or, you can swap the character base from the uppercase/punctuation set to the lowercase/control character set, and back. The alternatives are displayed when you press START while the pointers are set on this option. The choices are to press "S" to swap the character base, or "L" to load a new font. Be sure that the diskette containing the font to be loaded is already in the drive before choosing the "L" option. If there are several character sets on the diskette, the program gives you a choice of files to load. After loading or swapping a character set, you return to the MENU.</p>
+
+
+
 <h2>Bibliography</h2>
 
 <p>The following works can help users wanting to learn more about the concepts used in <i>Mapmaker</i>. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
