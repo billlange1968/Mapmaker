@@ -43,11 +43,11 @@
 <p>5. Turn on your computer and your TV set.</p>
 <p>6. When the READY prompt displays on your TV screen, type</p>
 
-<code>RUN "D:MAPMAKER.BAS"</code>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>RUN "D:MAPMAKER.BAS"</code>
 
-<p>&nbsp;&nbsp;&nbsp;and press the RETURN key. The screen will clear, and then the message</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;and press the RETURN key. The screen will clear, and then the message</p>
 
-<code>PROGRAM INITIALIZATION</code>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>PROGRAM INITIALIZATION</code>
 
 <p>displays. The computer will access the diskette several times.</p>
 
