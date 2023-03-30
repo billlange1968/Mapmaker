@@ -31,7 +31,7 @@
 <h3>Using <i>Mapmaker</i> With Other Programs</h3>
 <p><i>Mapmaker</i> is written in ATARI BASIC, with liberal use of machine language routines accessed by the USR function. In particular, <i>Mapmaker</i> uses page six of memory. Therefore, don't use <i>Mapmaker</i> with another program using page six. (If you're not fmiliar with the concept of pages in memory, you probably have nothing to worry about.)
   
-<h2><a id="GettingStarted">Getting Started</a></h2>
+<h2 id="GettingStarted">Getting Started</h2>
 
 <h3>Duplicating The Files Onto Another Diskette</h3>
 
