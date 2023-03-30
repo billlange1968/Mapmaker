@@ -103,4 +103,4 @@
 
 <h3>The Mapmaker Menu</h3>
 
-<p>Let's</p>
+<p>Let's look at some more Mapmaker features. Press the OPTION key to display the Mapmaker menu.</p>
