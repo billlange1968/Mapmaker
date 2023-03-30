@@ -54,7 +54,7 @@
 <p>7. If this is your first look at Mapmaker, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</p>
 <p>8. Then the prompt</p>
 
-<code>Create a new map, or<br/>Load an existing map?</code>
+<code>Create a new map, or Load an existing map?</code>
 
 <p>displays. Type C to create a new map or L to load an existing one into memory.</p>
 
