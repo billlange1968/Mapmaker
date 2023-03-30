@@ -49,7 +49,9 @@
   <li>Then the prompt</li>
   <li>displays. Type C to create a new map or L to load an existing one into memory.</li>
   </ol>
-<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)
+  
+  
+<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)</i>
 
   
   
@@ -68,7 +70,7 @@
   <p> 10. Then the prompt</p>
   <p> 11. displays. Type C to create a new map or L to load an existing one into memory.</p>
 
-<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)
+<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)</i>
 
   
   
