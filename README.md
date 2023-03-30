@@ -7,7 +7,7 @@
   <strong><i>APX Mapmaker by Stephen W. Hall</i></strong>
 
 </p>
-<i>When using Mapmaker with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
+<i>When using <i>Mapmaker</i> with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
   
 <h2>Introduction</h2>
 
@@ -127,9 +127,9 @@
 
 <h3>Creating A New Map</h3>
 
-<p>Let's look at how to initiate a new map. Type RUN and press RETURN. The program returns you to PROGRAM INITIALIZATION. This time, type "C" in response to the Create ... Load prompt. The program requests the dimensions of your new map, width first. Choose any even width between 22 and 128 (Mapmaker automatically rounds an odd number down by 1) and press RETURN. Using an even number is a requiredment of the fine scrolling routine. Now choose the height; the range can be from 13 to 255. However, width times height cannot exceed either 4K (4096) on a 32K system, or 8K (8192) on a 40K system. If you pick a height that is too large, Mapmaker will correct your number to an acceptable one.</p>
+<p>Let's look at how to initiate a new map. Type RUN and press RETURN. The program returns you to PROGRAM INITIALIZATION. This time, type "C" in response to the Create ... Load prompt. The program requests the dimensions of your new map, width first. Choose any even width between 22 and 128 (<i>Mapmaker</i> automatically rounds an odd number down by 1) and press RETURN. Using an even number is a requiredment of the fine scrolling routine. Now choose the height; the range can be from 13 to 255. However, width times height cannot exceed either 4K (4096) on a 32K system, or 8K (8192) on a 40K system. If you pick a height that is too large, <i>Mapmaker</i> will correct your number to an acceptable one.</p>
 
-<p>After entering height, Mapmaker starts creating your map display by laying out the workspace. It draws a border around your map area, and assigns a set of default colors to the color registers. ("Default" just means that these are the standard colors. Black is the ATARI default background color.) You can check these colors through the color palette routine. After drawing the borderm, you are ready to edit. Go to it. You've already done some editing. An appendix contains a complete listing of the all-purpose (ALLPRPS.SET) character set. Read the sections titled "Character Sets" and "Color Registers" to understand better how to use the characters.</p>
+<p>After entering height, <i>Mapmaker</i> starts creating your map display by laying out the workspace. It draws a border around your map area, and assigns a set of default colors to the color registers. ("Default" just means that these are the standard colors. Black is the ATARI default background color.) You can check these colors through the color palette routine. After drawing the borderm, you are ready to edit. Go to it. You've already done some editing. An appendix contains a complete listing of the all-purpose (ALLPRPS.SET) character set. Read the sections titled "Character Sets" and "Color Registers" to understand better how to use the characters.</p>
 
 <h3>Saving A Map</h3>
 
@@ -177,7 +177,7 @@
 <h2>Reference</h2>
 
 <a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">APX Mapmaker</a><br/>
-<a href="https://archive.org/details/APXMapmakerType5">APX Mapmaker Manual<a/><br/>
+<a href="https://archive.org/details/APXMapmakerType5">APX <i>Mapmaker</i> Manual<a/><br/>
 <a href="https://archive.org/details/APXMapmakerType5">Altirra, an 8-bit Atari computer emulator<a/><br/>
  
 
