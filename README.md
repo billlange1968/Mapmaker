@@ -69,10 +69,14 @@
 
 <p>Responding C tells the computer to set up memory for a new map. The program ask you for the dimensions of the display area, measured in characters. Width can range from 22 to 128 characters and must be an even number (odd numbers are automatically rounded down). Height can reange from 13 to 255 characters. The only other limitation on height is that it can't exceed a value which, when multiplied by width, equals more than 4K (4096 bytes). On systems with 40K or more of computer memory, the maximum display area is 8K (8192 bytes). The computer will substitute legal values for any values entered that aren't within the acceptable ranges. If these legal values aren't adequate for your purposes, reconsider the layout of your map project.</p>
 
+<p>
+
 ![mapmaker-48-48-new-map](https://user-images.githubusercontent.com/3913623/228865430-c6634cfa-da74-40f4-8e96-643f098aaee1.png)
 <br/>
 <strong><i>New Blank 48x48 Map</i></strong>
 
+ </p>
+ 
 <p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. Mapmaker loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
   
 <h2>Demonstrating Mapmaker</h2>
@@ -140,6 +144,14 @@
 <p>Anyone who has experimented with the extensive graphics capabilities of the ATARI Computer is familiar with its high-resolution, multicolor graphics mode. Using this mode, a programmer can draw quite detailed pictures as long as he or she is willing to plot out the graphics commands neeeded to produce an elaborate display. Various hardware and software aids are available to help non-professional users create impressive hi-res screen displays. No matter what assistance is obtained from these products, however, hi-res displays are significant consumers of computer memory. A single screen of GRAPHICS 7 display requires about 4K of memory. While this is not too taxing for a BASIC program run on a 40K, disk-based system, few programmers are satisfied with a single hi-res picture. The alternatives for adding additional displays are either frequent disk access or significant additional memory commitment.</p>
 
 <p>A much more serious problem arises for programmers wanting to create and use a multiscreen display with viewing of the display through scrolling. At 32 bytes per screen, a modest ten-screen display leaves no room for program logic. Obviously, this situation is unacceptable. Fortunately for ATARI Computer owners, the computer comes to the resuce with two advanced features that in combination make creating a hi-res, ten-screen display possible in just 2.4K of memory. These features are the five-color text modes and the ability of the ATARI Computer to use redefined character sets.</p>
+
+<p>
+ 
+![eastern-front-1941-crimea](https://user-images.githubusercontent.com/3913623/228945344-c3442434-39e9-404a-88c0-d4845ce3f429.png)
+<br/>
+<strong><i>Eastern Front (1941)</i></strong>
+
+</p>
 
 <p>Most users have seen displays using the larger multicolor text modes. In BASIC, these are the mode GRAPHICS 1 and 2. By using GRAPHICS 2, in particular, a single text character can fill an 8x8 pix area of the screen. By redefining text characters so that they become portions of a picture or map display, a small allotment of screen memory can hold a truly impressive multiscreen display. Anyone who has seen the program <i><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-eastern-front-1941_5986.html">Eastern Front (1941)</a></i> can attest to the remarkable detail obtainable from a small amount of screen display memory. The multiscreen map, plus extensive game logic, of <i>Eastern Front</i> requires only 16K of memory.<p> 
 
