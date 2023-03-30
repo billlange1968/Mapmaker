@@ -223,7 +223,62 @@
 
 <p>Use this option to load a different character set file. Or, you can swap the character base from the uppercase/punctuation set to the lowercase/control character set, and back. The alternatives are displayed when you press START while the pointers are set on this option. The choices are to press "S" to swap the character base, or "L" to load a new font. Be sure that the diskette containing the font to be loaded is already in the drive before choosing the "L" option. If there are several character sets on the diskette, the program gives you a choice of files to load. After loading or swapping a character set, you return to the MENU.</p>
 
+<code>RUN FONT EDITOR</code>
 
+<p>This selection isn’t active in this version of <i>Mapmaker</i>. Choosing this selection has no effect other than to reset the MENU pointer at EDIT MAP. It’s included because the option to move back and forth quickly and easily between <i>Mapmaker</i> and a character editor program is often desirable when you're designing the characters as they’re needed, rather than all at once before map editing commences. The option is inactive, in part, because its exact form depends on the character editor program in use, and in part because alterations are usually required in the editor program to optimize the rotation between it and <i>Mapmaker</i>. See the section titled "Character Sets" for further information</p>.
+
+<code>CHANGE COLOR REGISTERS</code>
+
+<p>Use this option to activate a mechanism for altering the colors in the five “playfieid" color registers. The screen shows a split-screen display. The color of register 1 fills the upper area. In the lower text window are instructions for altering the registers.</p>
+
+<p>You can vary both the hue and the intensity of colors, using either the keyboard or joystick. To change the hue, move the joystick right or left, or hold down the CTRL key and press the left-arrow or right-arrow. As the text window indicates, the first register displayed is register 1. To select registers 2 - 4 or the background "B" register, press the SELECT key. The color of each register displays in turn. The colors selected apply only to the map display, but the changes are permanent, and are stored with the map file on diskette. You can alter them again by returning to this option. Press the OPTION key to return to the MENU. Instructions for using the color changing facility display in the text window.</p>
+
+<code>SAVE MAP TO DISK</code>
+
+<p>Use this option to save your entire map on the diskette currently in drive 1. Use SAVE often; it protects your work. The file will contain the values of the five color registers for the map at the time you select this option. <i>Mapmaker</i> includes an automatic file naming facility. If you’re creating a new map display, <i>Mapmaker</i> assigns the name FILE1.MAP to your map the first time you save it. If a file already exists on the diskette named FILE1.MAP, <i>Mapmaker</i> overwrites it, unless it is currently locked. If <i>Mapmaker</i> encounters such a locked file, the program names the new map file FILE2.MAP. Subsequent files are named FILE3.MAP, and so on.</p>
+
+<p>At PROGRAM INITIALIZATION time, if you’re loading an existing MAP file, that file is unlocked, and <i>Mapmaker</i> uses that filename when you select the SAVE option. You may freely change filenames through the DOS menu. The only requirement is that the extender of the filename must be ".MAP" (for example, "USA.MAP"). The automatic filenaming facility is efficient and safe, but it requires you always to exit <i>Mapmaker</i> by way of the QUIT option. <strong>Never leave <i>Mapmaker</i> by pressing the SYSTEM RESET key.</strong> Once the MAP file has been saved, control returns to the MENU. You can return to EDIT mode or terminate the session using the QUIT option. See the section on MAP FILES for further information regarding the contents of saved files.</p>
+
+<code>QUIT</code>
+
+<p>Use this option to leave <i>Mapmaker</i>. Using QUIT right after using the SAVE option locks your MAP file before you exit the program. Otherwise, when you select QUIT, the program displays a warning that no SAVE has occurred since the last time you were in EDIT mode. If you forgot to save your display, press OPTION to return to the MENU. Otherwise, pressing START again locks any currently open MAP file and returns you to BASIC.</p>
+
+<h2>Technical Information</h2>
+
+<h3>Understanding Redefined Text Displays</h3>
+
+<p>To understand the technique involved in creating a text-based, high-resolution display, you first need to understand the difference between a text mode and a bit-map mode. The computer generated display on the television screen is composed of many small dots, called "pixels" (for "picture element"). A given pixel appears as a dot of color on the screen, or as a gray or white dot. Screen displays are made up of patterns of these dots. A bit-map display uses computer memory to store the status of individual pixels using one or two bits of memory. Two-color, bit-map graphics modes use one bit per pixel ("on" or "off"), whereas four-color modes use two bits per pixel (to choose one of four colors). Although these modes let a single byte of memory store the color data for four or eight individual pixels, higher resolution displays can have thousands of pixels on the screen.</p>
+
+<p>Text modes, on the other hand, use relatively little screen memory, because each byte now names a text character. Individual text characters on the screen comprise an area of 64 pixels (an 8x8 area); hence much less memory is needed to fill the screen. When operating in a text mode, the screen display system reads each byte of screen memory and uses the value found to locate an eight-byte shape in a table of character shapes. The 64 bits of this byte group describe the appearance of the text character on the screen. For example, Figure 1 shows the shape of the letter "R" in standard ATARI text format.</p>
+
+<strong>Figure 1: "R" in standard ATARI text format</strong>
+
+
+
+
+
+
+
+
+
+
+<h3>Map Files</h3>
+
+<p>If you ever plan to do anything with the maps you create other than to revel in how clever they are, you must understand the structure of the files in which they are saved on diskette. The map data files must have the extender "MAP" in the filename. <i>Mapmaker</i> recognizes no other data file. The program also contains an automatic file naming system described earlier in this manual.</p>
+
+<p>When <i>Mapmaker</i> saves a display, it writes a diskette file, which contains three sub-elements. The first two bytes of the file are the width and height of the display in numbers of characters. These values are always less than 256 and thus are one byte in size. When a file is read in, these two values are used to determine the amount of display RAM required for the display. This is particularly critical considering that a display block cannot cross a 4K boundary in RAM, while <i>Mapmaker</i> displays can range up to 8K.</p>
+
+<p>The next five bytes on the file are the values of the five color registers, first the four text registers and then the background color. This enables <i>Mapmaker</i> to restore the color choices made during earlier editing sessions. The third and largest subsection of the file is the map data. This is written by the simple yet effective method of defining the entire display area in RAM as the buffer for a CIO call for disk output. I am indebted to the publication <i>De Re ATARI</i> for describing the function and use of the IOCB in relation to the multiple GET CHARACTERS function. This little subroutine string (CIOS) in <i>Mapmaker</p> does yeoman service in quickly reading in font and map files and in writing out display data. Five simple POKES and a USR call, and you can read or write any data file. Lines 8000-8080 in <p>Mapmaker</p> write the MAP file. If you can understand this, you can construct the necessary code to read the map into another program application. Making maps is fun, but using them in other programs is rewarding. Read <i>De Re ATARI</i> and examine <i>Mapmaker</i>, then write your own program around a map display of your own creation. That is what <i>Mapmaker</i> was really created for.</p>
+
+<h3>Fine Scrolling</h3>
+
+<p>Face it, you really have to know something about assembly language to implement fine scrolling. This technique requires not only a wholesale modification (actually a complete rewrite) of the display list, but also the ability to update the entire display list during the course of a single vertical blank. Furthermore, my experiments with the fine scrolling registers suggest that trying to manipulate them with POKEs simply results in a jumpy, unstable screen display. In short, if you don’t know a lot about display lists, USR routines and vertical blank interrupts, get someone to teach you before you try to implement fine scrolling.</p>
+
+<p>Assuming you are at ease with these subjects, the assembly listing of SCROLL.OBJ is provided for your information. It is read into the unused area of the player-missile graphics region, which physically resides just below the display area in <i>Mapmaker</i>. (You didn’t realize <i>Mapmaker</i> has PM graphics? What do you think the cursor coordinate readout is?) Once read in, it is activated by a short USR routine in line 11601 that resets the immediate vertical blank vector to the address of SCROLL. Henceforth, each time the screen is drawn, this routine is executed. It looks to see if the proper keyboard or joystick conditions exist to command scrolling, and if these are tripped, it executes the proper steps to accomplish the scrolling function.</p>
+
+<p>The assembly listing is pretty well documented. If you intend to use a map of your creation in another program, you’ll have to use a routine similar to SCROLL to enable you to see the whole display. Note that SCROLL uses some page zero of RAM and also stores some values in page six. SCROLL used to live in page six. That was when it was only joystick-driven. When I added keyboard drive, it outgrew one page of RAM. I moved it, but the data addresses stuck. There is so much going on in <i>Mapmaker</i> anyway, what with vertical blank interrupts and multiple display lists, that I thought it best to ban any other routines from page six while <i>Mapmaker</i> was running. Note, by the way, that <i>Mapmaker</i> supports three separate display lists simultaneously.</p>
+
+<p><i>De Re ATARI</i> has something to say about fine scrolling, but you have to see it in action to really learn how to use it. SCROLL is in this manual because you have to understand the technique before you can apply your maps to other applications. I hope it becomes a little clearer to those of you who choose to delve more deeply into your computer’s capabilities.</p>
 
 <h2>Bibliography</h2>
 
