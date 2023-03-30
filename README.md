@@ -103,4 +103,25 @@
 
 <h3>The Mapmaker Menu</h3>
 
-<p>Let's look at some more Mapmaker features. Press the OPTION key to display the Mapmaker menu.</p>
+<p>Let's look at some more Mapmaker features. Press the OPTION key to display the Mapmaker menu. We're back to the standard character set. The MENU contains six options. It also tells you how to use the MENU. You move the pointers by pressing SELECT. To choose an option, set the pointer on the option and press START. Note that SELECT and START have different functions, depending on whether you're in EDIT mode or MENU mode. If you were to press START now, you would return to the map. Go ahread and press it to verify what happens. Now, press OPTION again to return to the MENU.</p>
+
+<p>Press SELECT a few times, so the pointers are on CHANGE COLOR REGISTERS. Then press START. Now you're looking at the color palette routine. The color in the large screen area is the color of register 1. All the characters on the map that are this color are entered as register 1 characters. Press SELECT several times; as the text window indicates, this rotates the color registers. Next, we will change one of the colors. Select register B, the background color register. Right now, it's a rust orange. Let's make it white, so the map will look like winter. To change colors, we need to change both hue and intensity.</p>
+
+<h3>Changing Hue</h3>
+
+<p>To change the hue, you use either the joystick or the arrow keys (you need to use CTRL with the arrow key in this instance). Push the joystick left or right, or press the left-arrow or right-arrow key. The color changes in the big window. Keep pushing the joystick or pressing the arrow key until the gray color appears.</p>
+
+<h3>Changing Intensity</h3>
+
+<p>Now, change the intensity, which is the brightness of the color. We are currently looking at white, so a bright white is really white, while a dim white is gray, and a "dark" white is black. To change the intensity, push the joystick forward or back, or use the up-arrow or down-arrow. Get a nice bright white. Once you have it white, press OPTION to return to the MENU and then press START to return to the map. The background is now white, a field of snow. Or did you change the wrong register? Maybe you have snowy mountains instead. Go ahead; experiment with the colors. You're getting used to using Mapmaker.</p>  
+
+<h3>Changing Character Sets</h3>
+
+<p>After you've tried out the color changing routine, go back to the MENU and select the CHANGE FONT option. In Mapmaker you work from a set of 64 characters. However, to make a complex display, we sometimes need more than 64 characeters. The full character set has room for 128 characters. You can swap to the second set of 64 by using the CHANGE FONT option of the MENU. You still can't use more than one of the 64 character subsets on any one line of the display, but skilled programmers can divide the screen and use different map "lattitudes." With CHANGE FONT, you can swap the character base, or load an entirely new font of characters. This can make the map look pretty strange.</P>
+
+<p>Let's try it. Press START with the pointer on the CHANGE FONT option. Then, press the "S" key for "swap". Now, return to EDIT mode. The map is no longer a map, but a field of text characters. Go back to the MENU again. Now, we want to exit from Mapmaker briefly. Set the pointer on the QUIT option. Make it a practice never to leave Mapmaker except through the QUIT option. This time, we don't want to alter the demostration file, and so we just QUIT. Now, press START and read the warning. This protects you from losing a lot of work by accident later on. This time, we press START again, and the program terminates after locking DEMO.MAP on the diskette.</p>
+
+<h3>Creating A New Map</h3>
+
+
+
