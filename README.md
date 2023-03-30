@@ -88,6 +88,6 @@
 
 ![mythical kingdom](https://user-images.githubusercontent.com/3913623/228872287-828fc071-2a1f-4353-a439-c04c800a6e5c.png)
 <br/>
-<strong><i>Mythical Kingdom Map (DEMO.MAP) With Editing Aids Off</i></strong>
+<strong><i>Somewhere On The Mythical Kingdom Map (DEMO.MAP) With Editing Aids Off</i></strong>
 
 <p>Now, let's look at the whole map. Press and hold down the trigger button on the joystick, and pull the joystick toward you. This moves the screen "window" down the display. (You could also say that the display moves up. For scrolling, we always pay attention to the direction of window movement, not display movement.) To move the window under keyboard control, hold down the SHIFT key and press the down-arrow. Now, push the joystick to the  right, or press the right-arrow to move the window to the right. You can move the window in any direction under joystick or keyboard control. This is called scrolling. The smooth movement of the window is called "fine" scrolling. The scrolling stops when the window arrives at the edge of teh display. Examine the map. You're looking at at a map of a mythical kingdom. With Mapmaker, you can make a map just like this.</p>
