@@ -63,8 +63,9 @@
   <p> 3. Turn on your disk drive.</p>
   <p> 4. When the BUSY light goes out, open the disk drive door and insert the Mapmaker diskette with the label in the lower right-hand corner nearest to you.</p>
   <p> 5. Turn on your computer and your TV set.</p>
-  <p> 6. When the READY prompt displays on your TV screen, type</p>
-  <p> 7. and press the RETURN key. The screen will clear, and then the message</p>
+  <p> 6. When the READY prompt displays on your TV screen, type<br/>
+         RUN "D:MAPMAKER.BAS"</br>
+         and press the RETURN key. The screen will clear, and then the message</p>
   <p> 8. displays. The computer will access the diskette several times.</p>
   <p> 9. If this is your first look at Mapmaker, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</p>
   <p> 10. Then the prompt</p>
