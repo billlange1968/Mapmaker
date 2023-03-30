@@ -49,7 +49,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>PROGRAM INITIALIZATION</code>
 
-<p>displays. The computer will access the diskette several times.</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;displays. The computer will access the diskette several times.</p>
 
 <p>7. If this is your first look at Mapmaker, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</p>
 <p>8. Then the prompt</p>
