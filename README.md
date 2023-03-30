@@ -123,7 +123,16 @@
 
 <h3>Creating A New Map</h3>
 
+<h2>Bibliography</h2>
 
+<p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
+
+<p>Chen, Amy et al., De Re ATARI, ATARI Program Exchange (APX-90008), 1981.</p>
+<p>Crawford, Chris, Source Code for Easter Front (1941), ATARI Program Exchange (APX-20095), 1981.</p>
+<p>Inman, Don and Kurt Inman, The ATARI Assembler, Reston Publishing Company Inc., 1981.</p>
+<p>Lock, Robert, ed., COMPUTE'S First Book of ATARI, Small Systems Services, Inc., 1981.</p>
+<p>Moore, Herb, Judy Lower and Bob Albrecht, ATARI Sound and Graphics, John Wiley & Sons, Inc., 1982.</p>
+<p>Poole, Lon, Martin McNiff & Steven Cook. Your ATARI Computer, Osborne/McGraw-Hill, 1982.</p>
 
 <h2>Reference</h2>
 
