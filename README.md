@@ -29,4 +29,24 @@
 <p>Mapmaker is written in ATARI BASIC, with liberal use of machine language routines accessed by the USR function. In particular, Mapmaker uses page six of memory. Therefore, don't use Mapmaker with another program using page six. (If you're not fmiliar with the concept of pages in memory, you probably have nothing to worry about.)
   
 <h2>Getting Started</h2>
+
 <h3>Duplicating The Files Onto Another Diskette</h3>
+
+<p>Mapmaker is a disk-based, and uses or creates four seperate diskette files in to process of creating a screen display. For this reason, you need to copy the files MAPMAKER.BAS and SCROLL.OBJ onto another diskette before using the program. First-time users should duplicate the entire diskette to transfer the character set file (ALLPRPS.SET) and the demonstration file (DEMO.MAP) along with the program files.</p>
+
+<h3>Loading Mapmaker Into Computer Memory</h3>
+
+<ol>
+  <li>Insert the ATARI BASIC Language Cartridge in the cartridge slot of your computer.</li>
+  <li>If you plan to use the Joystick Controller, plug it into the first controller jack of your computer console.</li>
+  <li>Turn on your disk drive.</li>
+  <li>When the BUSY light goes out, open the disk drive door and insert the Mapmaker diskette with the label in the lower right-hand corner nearest to you.</li>
+  <li>Turn on your computer and your TV set.</li>
+  <li>When the READY prompt displays on your TV screen, type</li>
+  <li>and press the RETURN key. The screen will clear, and then the message</li>
+  <li>displays. The computer will access the diskette several times.</li>
+  <li>If this is your first look at Mapmaker, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</li>
+  <li>Then the prompt</li>
+  <li>displays. Type C to create a new map or L to load an existing one into memory.</li>
+  </ol>
+<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)
