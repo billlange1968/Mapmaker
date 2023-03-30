@@ -45,7 +45,7 @@
 
 <code>RUN "D:MAPMAKER.BAS"</code>
 
-<p>and press the RETURN key. The screen will clear, and then the message</p>
+<p>&nbsp;&nbsp;&nbsp;and press the RETURN key. The screen will clear, and then the message</p>
 
 <code>PROGRAM INITIALIZATION</code>
 
