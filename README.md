@@ -60,6 +60,13 @@
 
 <i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)</i>
 
+<p>Responding L tells the computer to scan the diskette for MAP files. If it finds just one, it loads the file automatically. If it finds two or more, the program asks you which file you want to load.</p>
+
+<p>Mapmaker than loads in your specified file and goes into EDIT mode.</p>
+
+<p>Responding C tells the computer to set up memory for a new map. The program ask you for the dimensions of the display area, measured in characters. Width can range from 22 to 128 characters and must be an even number (odd numbers are automatically rounded down). Height can reange from 13 to 255 characters. The only other limitation on height is that it can't exceed a value which, when multiplied by width, equals more than 4K (4096 bytes). On systems with 40K or more of computer memory, the maximum display area is 8K (8192 bytes). The computer will substitute legal values for any values entered that aren't within the acceptable ranges. If these legal values aren't adequate for your purposes, reconsider the layout of your map project.</p>
+
+<p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. Mapmaker loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
   
   
   
