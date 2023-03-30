@@ -133,6 +133,16 @@
 
 <p>Be sure to read the rest of the manual before getting too far into using Mapmaker. It's full of useful information.</p>
 
+<h2>Using Mapmaker</h2>
+
+<h3>Background</h3>
+
+<p>Anyone who has experimented with the extensive graphics capabilities of the ATARI Computer is familiar with its high-resolution, multicolor graphics mode. Using this mode, a programmer can draw quite detailed pictures as long as he or she is willing to plot out the graphics commands neeeded to produce an elaborate display. Various hardware and software aids are available to help non-professional users create impressive hi-res screen displays. No matter what assistance is obtained from these products, however, hi-res displays are significant consumers of computer memory. A single screen of GRAPHICS 7 display requires about 4K of memory. While this is not too taxing for a BASIC program run on a 40K, disk-based system, few programmers are satisfied with a single hi-res picture. The alternatives for adding additional displays are either frequent disk access or significant additional memory commitment.</p>
+
+<p>A much more serious problem arises for programmers wanting to create and use a multiscreen display with viewing of the display through scrolling. At 32 bytes per screen, a modest ten-screen display leaves no room for program logic. Obviously, this situation is unacceptable. Fortunately for ATARI Computer owners, the computer comes to the resuce with two advanced features that in combination make creating a hi-res, ten-screen display possible in just 2.4K of memory. These features are the five-color text modes and the ability of the ATARI Computer to use redefined character sets.</p>
+
+<p>Most users have seen displays using the larger multicolor text modes. In BASIC, these are the mode GRAPHICS 1 and 2. By using GRAPHICS 2, in particular, a single text character can fill an 8x8 pix area of the screen. By redefining text characters so that they become portions of a picture or map display, a small allotment of screen memory can hold a truly impressive multiscreen display. Anyone who has seen the program <i>Eastern Front (1941)</i> can attest to the remarkable detail obtainable from a small amount of screen display memory. The multiscreen map, plus extensive game logic, of <i>Eastern Front</i> requires only 16K of memory.<p> 
+
 <h2>Bibliography</h2>
 
 <p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
