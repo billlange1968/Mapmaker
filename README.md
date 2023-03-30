@@ -125,3 +125,8 @@
 
 
 
+<h2>Reference</h2>
+
+<a href="https://archive.org/details/APXMapmakerType5">APX Mapmaker Manual<a/><br/>
+ 
+
