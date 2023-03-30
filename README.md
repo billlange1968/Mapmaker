@@ -91,3 +91,10 @@
 <strong><i>Somewhere In The Mythical Kingdom (DEMO.MAP) With Editing Aids Off</i></strong>
 
 <p>Now, let's look at the whole map. Press and hold down the trigger button on the joystick, and pull the joystick toward you. This moves the screen "window" down the display. (You could also say that the display moves up. For scrolling, we always pay attention to the direction of window movement, not display movement.) To move the window under keyboard control, hold down the SHIFT key and press the down-arrow. Now, push the joystick to the  right, or press the right-arrow to move the window to the right. You can move the window in any direction under joystick or keyboard control. This is called scrolling. The smooth movement of the window is called "fine" scrolling. The scrolling stops when the window arrives at the edge of teh display. Examine the map. You're looking at at a map of a mythical kingdom. With Mapmaker, you can make a map just like this.</p>
+
+<h3>Making A Map</h3>  
+
+<p>Let's find out how it's done. Press the SELECT key again. Do you see the cursor? If it isn't on the screen already, it will be just outside the screen. Move the cursor until it appears on the edge of the screen. You may have noticed something else. The coordinates readout is now white. Press SELECT twice more; now it's black again. This black/white shift allows you to read the coordinates whether the background color is light or dark.</p>
+
+<p>Ass you move the cursor around, notice how the cursor highlights the shape of individual map characters. This points out how a map is a set of redefined characters placed side by side. The concept is quite simple once you get used to it. Instead of letters on the screen, we have map characters --- trees, rivers, and mountains. The shapes are contained on a diskette file called ALLPRPS.SET, which loaded into the computer during PROGRAM INITIALIZATION.</p>
+
