@@ -13,7 +13,7 @@
 
 <h3>Overview</h3>
 
-<p><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">Mapmaker</a> is an easy-to-use utility to help you create multiscreen displays using redefined, BASIC Graphics mode 2 characters. To create a map, you first define the dimensions of the total display area, and then you enter characters from the computer keyboard. Mapmaker acts as an easel upon which you can try out different combinations of shapes by displaying them on the screen. The program's fine scrolling feature allows smooth movement from one part of your map to another by using either a Joystick Controller or the directional arrows on the computer keyboard. Mapmaker comes with an all-purpose character set of map elements. However, you can use a separate character editor to create your own mapping characters and then produce an infinite variety of displays with Mapmaker. The program supports four character colors, plus a background color, and the package contains an easy-to-use facility for changing the playfield color registers. When you complete a map, the program saves your file on diskette.</p>
+<p><i><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">Mapmaker</a></i> is an easy-to-use utility to help you create multiscreen displays using redefined, BASIC Graphics mode 2 characters. To create a map, you first define the dimensions of the total display area, and then you enter characters from the computer keyboard. <i>Mapmaker</i> acts as an easel upon which you can try out different combinations of shapes by displaying them on the screen. The program's fine scrolling feature allows smooth movement from one part of your map to another by using either a Joystick Controller or the directional arrows on the computer keyboard. <i>Mapmaker</i> comes with an all-purpose character set of map elements. However, you can use a separate character editor to create your own mapping characters and then produce an infinite variety of displays with <i>Mapmaker</i>. The program supports four character colors, plus a background color, and the package contains an easy-to-use facility for changing the playfield color registers. When you complete a map, the program saves your file on diskette.</p>
 
 <h3>Required Accessories</h3>
 <ul>
@@ -28,21 +28,21 @@
 <li>One ATARI Joystick</li>
 </ul>
 
-<h3>Using Mapmaker With Other Programs</h3>
-<p>Mapmaker is written in ATARI BASIC, with liberal use of machine language routines accessed by the USR function. In particular, Mapmaker uses page six of memory. Therefore, don't use Mapmaker with another program using page six. (If you're not fmiliar with the concept of pages in memory, you probably have nothing to worry about.)
+<h3>Using <i>Mapmaker</i> With Other Programs</h3>
+<p><i>Mapmaker</i> is written in ATARI BASIC, with liberal use of machine language routines accessed by the USR function. In particular, <i>Mapmaker</i> uses page six of memory. Therefore, don't use <i>Mapmaker</i> with another program using page six. (If you're not fmiliar with the concept of pages in memory, you probably have nothing to worry about.)
   
 <h2>Getting Started</h2>
 
 <h3>Duplicating The Files Onto Another Diskette</h3>
 
-<p>Mapmaker is a disk-based, and uses or creates four seperate diskette files in to process of creating a screen display. For this reason, you need to copy the files MAPMAKER.BAS and SCROLL.OBJ onto another diskette before using the program. First-time users should duplicate the entire diskette to transfer the character set file (ALLPRPS.SET) and the demonstration file (DEMO.MAP) along with the program files.</p>
+<p><i>Mapmaker</i> is a disk-based, and uses or creates four seperate diskette files in to process of creating a screen display. For this reason, you need to copy the files MAPMAKER.BAS and SCROLL.OBJ onto another diskette before using the program. First-time users should duplicate the entire diskette to transfer the character set file (ALLPRPS.SET) and the demonstration file (DEMO.MAP) along with the program files.</p>
 
-<h3>Loading Mapmaker Into Computer Memory</h3>
+<h3>Loading <i>Mapmaker</i> Into Computer Memory</h3>
 
 <p>1. Insert the ATARI BASIC Language Cartridge in the cartridge slot of your computer.</p>
 <p>2. If you plan to use the Joystick Controller, plug it into the first controller jack of your computer console.</p>
 <p>3. Turn on your disk drive.</p>
-<p>4. When the BUSY light goes out, open the disk drive door and insert the Mapmaker diskette with the label in the lower right-hand corner nearest to you.</p>
+<p>4. When the BUSY light goes out, open the disk drive door and insert the <i>Mapmaker</i> diskette with the label in the lower right-hand corner nearest to you.</p>
 <p>5. Turn on your computer and your TV set.</p>
 <p>6. When the READY prompt displays on your TV screen, type</p>
 
@@ -54,18 +54,18 @@
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;displays. The computer will access the diskette several times.</p>
 
-<p>7. If this is your first look at Mapmaker, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</p>
+<p>7. If this is your first look at <i>Mapmaker</i>, no messages relating to character set files will display. Later, when you have more than one character set file on diskette, the program will ask you which character set you want to load. When only one character set is on the diskette, the program loads it automatically.</p>
 <p>8. Then the prompt</p>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>Create a new map, or Load an existing map?</code>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;displays. Type C to create a new map or L to load an existing one into memory.</p>
 
-<i>Note. If you're a new user of Mapmaker, go to the next section, titled "Demonstrating Mapmaker", at this point.)</i>
+<i>Note. If you're a new user of <i>Mapmaker</i>, go to the next section, titled "Demonstrating <i>Mapmaker</i>", at this point.)</i>
 
 <p>Responding L tells the computer to scan the diskette for MAP files. If it finds just one, it loads the file automatically. If it finds two or more, the program asks you which file you want to load.</p>
 
-<p>Mapmaker than loads in your specified file and goes into EDIT mode.</p>
+<p><i>Mapmaker</i> than loads in your specified file and goes into EDIT mode.</p>
 
 <p>Responding C tells the computer to set up memory for a new map. The program ask you for the dimensions of the display area, measured in characters. Width can range from 22 to 128 characters and must be an even number (odd numbers are automatically rounded down). Height can reange from 13 to 255 characters. The only other limitation on height is that it can't exceed a value which, when multiplied by width, equals more than 4K (4096 bytes). On systems with 40K or more of computer memory, the maximum display area is 8K (8192 bytes). The computer will substitute legal values for any values entered that aren't within the acceptable ranges. If these legal values aren't adequate for your purposes, reconsider the layout of your map project.</p>
 
@@ -77,13 +77,13 @@
 
  </p>
  
-<p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. Mapmaker loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
+<p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. <i>Mapmaker</i> loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
   
-<h2>Demonstrating Mapmaker</h2>
+<h2>Demonstrating <i>Mapmaker</i></h2>
 
 <h3>Loading In The Demonstration Map</h3>  
 
-<p>Be sure you duplicate all the Mapmaker files into another diskette before proceeding. Then, following the instructions, in "Getting Started" up to step 8, you should now be looking at the screen displaying the message "PROGRAM INITIALIZATION" and "Create a new map, or Load an existing map?" At this point, press the "L" key to instruct Mapmaker to load a MAP file from diskette that demonstrates a map created with Mapmaker. The program then automatically loads and displays the DEMO.MAP. The upper left corner of the map fills the screen, and the entire map is read into display areas not currently visible. Next, Mapmaker reads in a machine language file (named SCROLL.OBJ) containing the fine scrolling routine. A cursor is blinking in the upper left corner of the display. The lower right of the screen contains a set of X and Y coordinates and the status of the I (INVERSE video) flag, which is currently OFF. The current cursor coordinates are 0,0.</p>
+<p>Be sure you duplicate all the <i>Mapmaker</i> files into another diskette before proceeding. Then, following the instructions, in "Getting Started" up to step 8, you should now be looking at the screen displaying the message "PROGRAM INITIALIZATION" and "Create a new map, or Load an existing map?" At this point, press the "L" key to instruct <i>Mapmaker</i> to load a MAP file from diskette that demonstrates a map created with <i>Mapmaker</i>. The program then automatically loads and displays the DEMO.MAP. The upper left corner of the map fills the screen, and the entire map is read into display areas not currently visible. Next, <i>Mapmaker</i> reads in a machine language file (named SCROLL.OBJ) containing the fine scrolling routine. A cursor is blinking in the upper left corner of the display. The lower right of the screen contains a set of X and Y coordinates and the status of the I (INVERSE video) flag, which is currently OFF. The current cursor coordinates are 0,0.</p>
 
 <h3>Moving Around The Display</h3>  
 
@@ -95,7 +95,7 @@
 <br/>
 <strong><i>Somewhere In The Mythical Kingdom (DEMO.MAP) With Editing Aids Off</i></strong>
 
-<p>Now, let's look at the whole map. Press and hold down the trigger button on the joystick, and pull the joystick toward you. This moves the screen "window" down the display. (You could also say that the display moves up. For scrolling, we always pay attention to the direction of window movement, not display movement.) To move the window under keyboard control, hold down the SHIFT key and press the down-arrow. Now, push the joystick to the  right, or press the right-arrow to move the window to the right. You can move the window in any direction under joystick or keyboard control. This is called scrolling. The smooth movement of the window is called "fine" scrolling. The scrolling stops when the window arrives at the edge of teh display. Examine the map. You're looking at at a map of a mythical kingdom. With Mapmaker, you can make a map just like this.</p>
+<p>Now, let's look at the whole map. Press and hold down the trigger button on the joystick, and pull the joystick toward you. This moves the screen "window" down the display. (You could also say that the display moves up. For scrolling, we always pay attention to the direction of window movement, not display movement.) To move the window under keyboard control, hold down the SHIFT key and press the down-arrow. Now, push the joystick to the  right, or press the right-arrow to move the window to the right. You can move the window in any direction under joystick or keyboard control. This is called scrolling. The smooth movement of the window is called "fine" scrolling. The scrolling stops when the window arrives at the edge of teh display. Examine the map. You're looking at at a map of a mythical kingdom. With <i>Mapmaker</i>, you can make a map just like this.</p>
 
 <h3>Making A Map</h3>  
 
@@ -103,11 +103,11 @@
 
 <p>Ass you move the cursor around, notice how the cursor highlights the shape of individual map characters. This points out how a map is a set of redefined characters placed side by side. The concept is quite simple once you get used to it. Instead of letters on the screen, we have map characters --- trees, rivers, and mountains. The shapes are contained on a diskette file called ALLPRPS.SET, which loaded into the computer during PROGRAM INITIALIZATION.</p>
 
-<p>Now, let's see how these characters are put on the screen. Position the character in an open space. The cursor is now just a blinking square. Press the START key. The cursor stops blinking. Next, press the semicolon (;) key. Voila! A tree. Press the START key again. The tree stops blinking. Now press the equal sign (=) key. Presto! Two mountains. Move the cursor away. The mountains remain, but they are blue. We want gold mountains, so position the cursor on the mountains and press the START key again. You see by now that this tells Mapmaker you want to enter a new character at the cursor location. Before you press a key, press th ATARI logo (inverse video) key. Now press the "." key. The I (INVERSE video) indicator shows ON. Move the cursor away, and !Shazam! the mountains are gold. That's all there is to it. Plug in characters at will. To remove those mountains, enter a blank character by pressing the space bar. To learn more about character sets and colors, read the sections titled "Character Sets" and "Color Registers".</p>
+<p>Now, let's see how these characters are put on the screen. Position the character in an open space. The cursor is now just a blinking square. Press the START key. The cursor stops blinking. Next, press the semicolon (;) key. Voila! A tree. Press the START key again. The tree stops blinking. Now press the equal sign (=) key. Presto! Two mountains. Move the cursor away. The mountains remain, but they are blue. We want gold mountains, so position the cursor on the mountains and press the START key again. You see by now that this tells <i>Mapmaker</i> you want to enter a new character at the cursor location. Before you press a key, press th ATARI logo (inverse video) key. Now press the "." key. The I (INVERSE video) indicator shows ON. Move the cursor away, and !Shazam! the mountains are gold. That's all there is to it. Plug in characters at will. To remove those mountains, enter a blank character by pressing the space bar. To learn more about character sets and colors, read the sections titled "Character Sets" and "Color Registers".</p>
 
-<h3>The Mapmaker Menu</h3>
+<h3>The <i>Mapmaker</i> Menu</h3>
 
-<p>Let's look at some more Mapmaker features. Press the OPTION key to display the Mapmaker menu. We're back to the standard character set. The MENU contains six options. It also tells you how to use the MENU. You move the pointers by pressing SELECT. To choose an option, set the pointer on the option and press START. Note that SELECT and START have different functions, depending on whether you're in EDIT mode or MENU mode. If you were to press START now, you would return to the map. Go ahread and press it to verify what happens. Now, press OPTION again to return to the MENU.</p>
+<p>Let's look at some more <i>Mapmaker</i> features. Press the OPTION key to display the <i>Mapmaker</i> menu. We're back to the standard character set. The MENU contains six options. It also tells you how to use the MENU. You move the pointers by pressing SELECT. To choose an option, set the pointer on the option and press START. Note that SELECT and START have different functions, depending on whether you're in EDIT mode or MENU mode. If you were to press START now, you would return to the map. Go ahread and press it to verify what happens. Now, press OPTION again to return to the MENU.</p>
 
 <p>Press SELECT a few times, so the pointers are on CHANGE COLOR REGISTERS. Then press START. Now you're looking at the color palette routine. The color in the large screen area is the color of register 1. All the characters on the map that are this color are entered as register 1 characters. Press SELECT several times; as the text window indicates, this rotates the color registers. Next, we will change one of the colors. Select register B, the background color register. Right now, it's a rust orange. Let's make it white, so the map will look like winter. To change colors, we need to change both hue and intensity.</p>
 
@@ -117,13 +117,13 @@
 
 <h3>Changing Intensity</h3>
 
-<p>Now, change the intensity, which is the brightness of the color. We are currently looking at white, so a bright white is really white, while a dim white is gray, and a "dark" white is black. To change the intensity, push the joystick forward or back, or use the up-arrow or down-arrow. Get a nice bright white. Once you have it white, press OPTION to return to the MENU and then press START to return to the map. The background is now white, a field of snow. Or did you change the wrong register? Maybe you have snowy mountains instead. Go ahead; experiment with the colors. You're getting used to using Mapmaker.</p>  
+<p>Now, change the intensity, which is the brightness of the color. We are currently looking at white, so a bright white is really white, while a dim white is gray, and a "dark" white is black. To change the intensity, push the joystick forward or back, or use the up-arrow or down-arrow. Get a nice bright white. Once you have it white, press OPTION to return to the MENU and then press START to return to the map. The background is now white, a field of snow. Or did you change the wrong register? Maybe you have snowy mountains instead. Go ahead; experiment with the colors. You're getting used to using <i>Mapmaker</i>.</p>  
 
 <h3>Changing Character Sets</h3>
 
-<p>After you've tried out the color changing routine, go back to the MENU and select the CHANGE FONT option. In Mapmaker you work from a set of 64 characters. However, to make a complex display, we sometimes need more than 64 characeters. The full character set has room for 128 characters. You can swap to the second set of 64 by using the CHANGE FONT option of the MENU. You still can't use more than one of the 64 character subsets on any one line of the display, but skilled programmers can divide the screen and use different map "lattitudes." With CHANGE FONT, you can swap the character base, or load an entirely new font of characters. This can make the map look pretty strange.</P>
+<p>After you've tried out the color changing routine, go back to the MENU and select the CHANGE FONT option. In <i>Mapmaker</i> you work from a set of 64 characters. However, to make a complex display, we sometimes need more than 64 characeters. The full character set has room for 128 characters. You can swap to the second set of 64 by using the CHANGE FONT option of the MENU. You still can't use more than one of the 64 character subsets on any one line of the display, but skilled programmers can divide the screen and use different map "lattitudes." With CHANGE FONT, you can swap the character base, or load an entirely new font of characters. This can make the map look pretty strange.</P>
 
-<p>Let's try it. Press START with the pointer on the CHANGE FONT option. Then, press the "S" key for "swap". Now, return to EDIT mode. The map is no longer a map, but a field of text characters. Go back to the MENU again. Now, we want to exit from Mapmaker briefly. Set the pointer on the QUIT option. Make it a practice never to leave Mapmaker except through the QUIT option. This time, we don't want to alter the demostration file, and so we just QUIT. Now, press START and read the warning. This protects you from losing a lot of work by accident later on. This time, we press START again, and the program terminates after locking DEMO.MAP on the diskette.</p>
+<p>Let's try it. Press START with the pointer on the CHANGE FONT option. Then, press the "S" key for "swap". Now, return to EDIT mode. The map is no longer a map, but a field of text characters. Go back to the MENU again. Now, we want to exit from <i>Mapmaker</i> briefly. Set the pointer on the QUIT option. Make it a practice never to leave <i>Mapmaker</i> except through the QUIT option. This time, we don't want to alter the demostration file, and so we just QUIT. Now, press START and read the warning. This protects you from losing a lot of work by accident later on. This time, we press START again, and the program terminates after locking DEMO.MAP on the diskette.</p>
 
 <h3>Creating A New Map</h3>
 
@@ -154,10 +154,16 @@
 </p>
 
 <p>Most users have seen displays using the larger multicolor text modes. In BASIC, these are the mode GRAPHICS 1 and 2. By using GRAPHICS 2, in particular, a single text character can fill an 8x8 pix area of the screen. By redefining text characters so that they become portions of a picture or map display, a small allotment of screen memory can hold a truly impressive multiscreen display. Anyone who has seen the program <i><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-eastern-front-1941_5986.html">Eastern Front (1941)</a></i> can attest to the remarkable detail obtainable from a small amount of screen display memory. The multiscreen map, plus extensive game logic, of <i>Eastern Front</i> requires only 16K of memory.<p> 
+ 
+<p><i>Mapmaker</i> lets you make multiscreen displays using redefined GRAPHCIS 2 characters. Without <i>Mapmaker</>, to create such a display, you'd have to arduously prepare a string of character names which, when displayed through an appropriate display list, would result in the desired map appearing on the screen.</p>
+ 
+ <p><i>Mapmaker</i> does not include a character set editor. There are a number of good text character editors on the market, including <i>Instedit</i>, available from APX. (See the section on "Character Sets" for a further discussion of character editors.) <i>Mapmaker</i> is equipped with an all-purpose mapping character set so that users without a character editor can still use the program. This character set is further described in the section titled "Character Sets". The map file included with the program demonstrates what can be done with <i>Mapmaker</i> using the all-purpose character set.</p>
+ 
+ 
 
 <h2>Bibliography</h2>
 
-<p>The following works can help users wanting to learn more about the concepts used in Mapmaker. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
+<p>The following works can help users wanting to learn more about the concepts used in <i>Mapmaker</i>. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Chen, Amy et al., <i><a href="https://archive.org/details/ataribooks-de-re-atari/mode/1up">De Re ATARI, ATARI Program Exchange</a></i> (APX-90008), 1981.</p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;Crawford, Chris, <i><a href="https://archive.org/details/APXSourceCodeForEasternFront1941Rev2/mode/1up">Source Code for Eastern Front (1941)</a></i>, ATARI Program Exchange (APX-20095), 1981.</p>
