@@ -138,5 +138,6 @@
 
 <a href="http://www.atarimania.com/game-atari-400-800-xl-xe-mapmaker_3141.html">APX Mapmaker</a><br/>
 <a href="https://archive.org/details/APXMapmakerType5">APX Mapmaker Manual<a/><br/>
+<a href="https://archive.org/details/APXMapmakerType5">Altirra, an 8-bit Atari computer emulator<a/><br/>
  
 
