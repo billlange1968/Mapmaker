@@ -137,7 +137,7 @@
 
 <p>Be sure to read the rest of the manual before getting too far into using Mapmaker. It's full of useful information.</p>
 
-<h2>Using Mapmaker</h2>
+<h2>Using <i>Mapmaker</i></h2>
 
 <h3>Background</h3>
 
@@ -159,7 +159,7 @@
  
 <p><i>Mapmaker</i> does not include a character set editor. There are a number of good text character editors on the market, including <i>Instedit</i>, available from APX. (See the section on "Character Sets" for a further discussion of character editors.) <i>Mapmaker</i> is equipped with an all-purpose mapping character set so that users without a character editor can still use the program. This character set is further described in the section titled "Character Sets". The map file included with the program demonstrates what can be done with <i>Mapmaker</i> using the all-purpose character set.</p>
  
- <p><i>Mapmaker</i> was originally developed to facilitate the creation of maps to be used in simulations of historical conflicts, in other words, for wargames. Wargames designers using <i>Mapmaker</i> will be encouraged to improve the quality of graphics in professionally designed simulation games. Whether you're a professional simulation game designer, or are simply interested in getting the most personal enjoyment out of your ATARI Computer, you'll find using <i>Mapmaker</i> a pleasurable and rewarding experience.</p>
+<p><i>Mapmaker</i> was originally developed to facilitate the creation of maps to be used in simulations of historical conflicts, in other words, for wargames. Wargames designers using <i>Mapmaker</i> will be encouraged to improve the quality of graphics in professionally designed simulation games. Whether you're a professional simulation game designer, or are simply interested in getting the most personal enjoyment out of your ATARI Computer, you'll find using <i>Mapmaker</i> a pleasurable and rewarding experience.</p>
  
 <h3>Program Capabilities</h3>
 
@@ -169,8 +169,17 @@
 
 <p>(If you have a 32K system, your maximum display area is limited to 4K of memory, rather than 8K. The full 8K is available only on systems with 40K or more of memory. However, a 4K area still leaves room for more than 17 screens of display.)</p>
 
+<p>GRAPHICS 2 is a five-color mode. That is, the characters can be any of four colors, and the background can be a fifth color. <i>Mapmaker</i> supplies a set of default colors (which differ from the standard ATARI default colors) and provides an easy-to-use facility for altering the "playfield" color registers to allow for any combination of five colors on the display. These color choices are stored with the diskette MAP file so that they are restored automatically upon recalling the map file.</p>
 
+<p>Your primary method of communicating with <i>Mapmaker</i> is through the keyboard. However, you can also use a joystick to control the display. The joystick provides for faster scrolling and cursor movement, particularly in diagonal motion. Other features include (1) the ability to swap character sets during editing, (2) a facility for accessing character editor programs directly from the <i>Mapmaker</i> program, (3) BREAK key disablement to protect against accidental loss of edit work, and (4) automatic file selection and naming.</p>
 
+<p>Creation of a multiscreen display is an unavoidably time-consuming task. Be prepared to spend several sessions creating a single display, and be prepared for certain amount of tedious repetition entering characters for portions of displays, such as bodies of water. Clever choice of character shapes, as well as careful selection of field versus ground, will ease your task considerably.</p>
+
+<p>If you're not very familiar with the concept of a hi-res display created from redefined character sets, read the section "Understanding Redefined Text Displays" before using <i>Mapmaker</i>.</p>
+ 
+<h2>EDIT Mode</h2>
+
+<h3>General Information</h3>
 
 <h2>Bibliography</h2>
 
