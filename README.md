@@ -181,6 +181,40 @@
 
 <h3>General Information</h3>
 
+<p>You use EDIT mode to edit your displays. While in EDIT mode, you can move the display window and the cursor using either the joystick or the arrow keys on the keyboard. You can alter the character under the cursor through the keyboard. The OPTION, SELECT, and START keys all have important functions in EDIT mode.</p>
+
+<h3>Scrolling</h3>
+
+<p><i>Mapmaker</i>'s ability to create multiscreen displays is useless unless you can view different portions of the display with ease. This is accomplished with a fine scrolling routine, which moves the screen across the display like a window. The routine is described in detail in the section titled "Fine Scrolling". To scroll the display, hold down the SHIFT key and press any of the four arrow keys. The window moves in the direction of the arrow pressed. For example, to see portions of the display below the bottom of the screen, use the down arrow.</p>
+
+<p>You can also scroll the display using a joystick. Press and hold the red trigger button on the joystick while pushing the joystick in the direction of desired window movement. You can scroll diagonally with a joystick, whereas you can’t with the keyboard arrows. The display will not scroll past the borders which define the length and width of the display.</p>
+
+<h3>The Cursor</h3>
+
+<p>When <i>Mapmaker</i> first goes into EDIT mode, the screen shows the upper left portion of the display. In the top left corner of the display, on the border, is a blinking cursor. The cursor keeps track of the current location of the character editor. In the lower right of the screen, the current coordinates of the cursor display. Starting from position 0,0 in the upper left, the X axis extends to the right along the width of the display. The Y axis runs down the screen matching the height of the display. As you move the cursor, the program constantly updates the coordinate information. The other information in the lower right concerns the status of the INVERSE flag. When this is OFF, character entry is in the colors of color registers 1 and 2. When the flag is ON, characters appear in the colors of registers 3 and 4. The flag flips each time you press the ATARI (INVERSE video) key prior to entering a new character onto the display. For more discussion of the INVERSE flag, see the section titled "Color Registers".</p>
+
+<p>You can move the cursor in several ways. You can move it by pressing an arrow key. Hold down an arrow key for repeated cursor movement. Or, you can move the cursor by pushing the joystick in the direction in which you want cursor movement. As with scrolling, you can move diagonally only through the joystick. The cursor also moves automatically under program control during scrolling. As the window is moved, the cursor remains in place. However, as the cursor disappears off the edge of the screen, it moves under program control so that it lurks about the edge of the display. This is indicated by the coordinates being updated during fine scrolling. When you finish scrolling, if the cursor isn't visible, a few cursor moves will bring it into view. Also, if you move the cursor off the screen, the cursor will move back to the screen as soon as you stop issuing cursor directions.</p>
+
+<p>The cursor indicates the current location for character insertion onto the display. This is further discussed in the following section, "Character Editing."</p>
+
+<p>You can turn off the cursor to view the display without the distraction of a blinking cursor. Press the SELECT key to remove the cursor and the information display in the lower right of the screen. Press SELECT again to redisplay the cursor. The SELECT key also alters the "colors" of the coordinate data. Orginally displayed in black, the readout will display in white when the cursor is turned off and then turned on again. This is useful when you alter the background color from the default choice of white to a dark intensity color. Press SELECT twice more to redisplay the readout in black.</p>
+
+<h3>Character Editing</h3>
+
+<p>You use the keyboard and the START key to enter and change characters on the display. Position the cursor at the location desired for a new character. Next, press the START key; the cursor stops blinking. Now press the key corresponding to the character desired. That character appears on the screen at the cursor location, and the cursor blinks again. The START key in EDIT mode signals to Mapmaker that the next key pressed should be translated into a character to be displayed at the current cursor location. You may press the ATARI key to change color registers after pressing the START key but before you press the key for the character. All keys are interpreted as characters, even RETURN, TAB, and SHIFT-CLEAR. The BREAK key is disabled. Any key you press is converted into characters. Therefore, you can't lose the display no matter what key you press (see the warning about the SYSTEM RESET key below, however). The keyboard is in lower case, so use the SHIFT key to enter uppercase characters. You can still use the CAPS-LOWR key to lock in upper case or the CONTROL (CTRL) key when you need to enter a series of such characters.</p>
+
+<p>The SYSTEM RESET key has not been disabled or reprogrammed. Never press this button while using <i>Mapmaker</i>, unless you’re certain you don’t wish to save your map work. To exit the program, use the MENU.</p>
+
+<h3>Exiting EDIT Mode</h3>
+
+<p>Use the OPTION key to leave EDIT mode and return to the MENU, where you can access <i>Mapmaker</i>'s special functions. You can also return to EDIT mode from the MENU. The next section describes the MENU functions.</p>
+
+<h2><i>Mapmaker</i> Menu</h2>
+
+<h3>General Information</h3>
+
+<p>In addition to the ability to save and recall edited map files, <i>Mapmaker</i> contains several special functions, which you can access through the MENU. The options are described below.</p>
+
 <h2>Bibliography</h2>
 
 <p>The following works can help users wanting to learn more about the concepts used in <i>Mapmaker</i>. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
