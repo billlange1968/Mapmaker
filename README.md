@@ -74,5 +74,8 @@
 
 <p>Upon receiving the display dimensions, the program switches to the display and draws a border around it. Mapmaker loads in the scrolling routine from diskette and then goes into EDIT mode.</p>
   
-  
-  
+<h2>Demonstrating Mapmaker</h2>
+
+<h3>Loading In The Demonstration Map</h3>  
+
+<p>Be sure you duplicate all the Mapmaker files into another diskette before proceeding. Then, following the instructions, in "Getting Started" up to step 8, you should now be looking at the screen displaying the message "PROGRAM INITIALIZATION" and "Create a new map, or Load an existing map?" At this point, press the "L" key to instruct Mapmaker to load a MAP file from diskette that demonstrates a map created with Mapmaker. The program then automatically loads and displays the DEMO.MAP. The upper left corner of the map fills the screen, and the entire map is read into display areas not currently visible. Next, Mapmaker reads in a machine language file (named SCROLL.OBJ) containing the fine scrolling routine. A cursor is blinking in the upper left corner of the display. The lower right of the screen contains a set of X and Y coordinates and the status of the I (INVERSE video) flag, which is currently OFF. The current cursor coordinates are 0,0.</p>
