@@ -163,6 +163,15 @@
  
 <h3>Program Capabilities</h3>
 
+<p>The standard dimensions of GRAPHICS 2 full screen display (really GRAPHICS 2+16) is 20 characters wid by 12 line high. The smallest display <i>Mapmaker</i> supports is a 22x13 character display. This limitiation is because the program uses a fine scrolling routine that cannot properly manage a single screen display. The limitation shouldn't be considered a liability, however. You'll quickly discover that a small display area gives you insufficient range for an interesting display.</p>
+
+<p>By comparison to the minimum display size, the maximum display supported by <i>Mapmaker</i> is truly awesome. The program makes up to 8K of memory available for screen display. At 240 bytes per screen, 8K provides room for a single display comprising over 34 screens of total display area. Display width can vary from 22 to 128 characters; height can range from 13 to 255 character lines. The only limitations are that the product of width times height cannot exceed 8K (8192 bytes) and the width must be an even number (to simplify the fine scrolling routine).</p>
+
+<p>(If you have a 32K system, your maximum display area is limited to 4K of memory, rather than 8K. The full 8K is available only on systems with 40K or more of memory. However, a 4K area still leaves room for more than 17 screens of display.)</p>
+
+
+
+
 <h2>Bibliography</h2>
 
 <p>The following works can help users wanting to learn more about the concepts used in <i>Mapmaker</i>. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
