@@ -252,7 +252,7 @@
 <p>Text modes, on the other hand, use relatively little screen memory, because each byte now names a text character. Individual text characters on the screen comprise an area of 64 pixels (an 8x8 area); hence much less memory is needed to fill the screen. When operating in a text mode, the screen display system reads each byte of screen memory and uses the value found to locate an eight-byte shape in a table of character shapes. The 64 bits of this byte group describe the appearance of the text character on the screen. For example, Figure 1 shows the shape of the letter "R" in standard ATARI text format.</p>
 
 <p>
-<img width="98" alt="atascii-R" src="https://user-images.githubusercontent.com/3913623/229177667-1dc0b740-65a3-437f-86af-6b5c370fd573.png">
+<img width="98" alt="atascii-R" src="https://user-images.githubusercontent.com/3913623/229177667-1dc0b740-65a3-437f-86af-6b5c370fd573.png"><br/>
 <strong>Figure 1: "R" in standard ATARI text format</strong>
 </p>
 
