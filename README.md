@@ -107,7 +107,7 @@
 
 <h3>The <i>Mapmaker</i> Menu</h3>
 
-<p>Let's look at some more <i>Mapmaker</i> features. Press the OPTION key to display the <i>Mapmaker</i> menu. We're back to the standard character set. The MENU contains six options. It also tells you how to use the MENU. You move the pointers by pressing SELECT. To choose an option, set the pointer on the option and press <code>START</code>. Note that <code>SELECT</code> and <code>START</code> have different functions, depending on whether you're in EDIT mode or MENU mode. If you were to press <code>START</code> now, you would return to the map. Go ahread and press it to verify what happens. Now, press OPTION again to return to the MENU.</p>
+<p>Let's look at some more <i>Mapmaker</i> features. Press the <code>OPTION</code> key to display the <i>Mapmaker</i> menu. We're back to the standard character set. The MENU contains six options. It also tells you how to use the MENU. You move the pointers by pressing SELECT. To choose an option, set the pointer on the option and press <code>START</code>. Note that <code>SELECT</code> and <code>START</code> have different functions, depending on whether you're in EDIT mode or MENU mode. If you were to press <code>START</code> now, you would return to the map. Go ahread and press it to verify what happens. Now, press <code>OPTION</code> again to return to the MENU.</p>
 
 <p>Press SELECT a few times, so the pointers are on CHANGE COLOR REGISTERS. Then press <code>START</code>. Now you're looking at the color palette routine. The color in the large screen area is the color of register 1. All the characters on the map that are this color are entered as register 1 characters. Press <code>SELECT</code> several times; as the text window indicates, this rotates the color registers. Next, we will change one of the colors. Select register B, the background color register. Right now, it's a rust orange. Let's make it white, so the map will look like winter. To change colors, we need to change both hue and intensity.</p>
 
@@ -117,7 +117,7 @@
 
 <h3>Changing Intensity</h3>
 
-<p>Now, change the intensity, which is the brightness of the color. We are currently looking at white, so a bright white is really white, while a dim white is gray, and a "dark" white is black. To change the intensity, push the joystick forward or back, or use the up-arrow or down-arrow. Get a nice bright white. Once you have it white, press OPTION to return to the MENU and then press <code>START</code> to return to the map. The background is now white, a field of snow. Or did you change the wrong register? Maybe you have snowy mountains instead. Go ahead; experiment with the colors. You're getting used to using <i>Mapmaker</i>.</p>  
+<p>Now, change the intensity, which is the brightness of the color. We are currently looking at white, so a bright white is really white, while a dim white is gray, and a "dark" white is black. To change the intensity, push the joystick forward or back, or use the up-arrow or down-arrow. Get a nice bright white. Once you have it white, press <code>OPTION</code> to return to the MENU and then press <code>START</code> to return to the map. The background is now white, a field of snow. Or did you change the wrong register? Maybe you have snowy mountains instead. Go ahead; experiment with the colors. You're getting used to using <i>Mapmaker</i>.</p>  
 
 <h3>Changing Character Sets</h3>
 
@@ -207,7 +207,7 @@
 
 <h3>Exiting EDIT Mode</h3>
 
-<p>Use the OPTION key to leave EDIT mode and return to the MENU, where you can access <i>Mapmaker</i>'s special functions. You can also return to EDIT mode from the MENU. The next section describes the MENU functions.</p>
+<p>Use the <code>OPTION</code> key to leave EDIT mode and return to the MENU, where you can access <i>Mapmaker</i>'s special functions. You can also return to EDIT mode from the MENU. The next section describes the MENU functions.</p>
 
 <h2><i>Mapmaker</i> Menu</h2>
 
@@ -217,7 +217,7 @@
 
 <code>EDIT MAP</code>
 
-<p>Use this option to exit from the MENU and enter EDIT mode. The screen returns to the map display at the same location that was on the screen when you pressed the OPTION key.</p>
+<p>Use this option to exit from the MENU and enter EDIT mode. The screen returns to the map display at the same location that was on the screen when you pressed the <code>OPTION</code> key.</p>
 
 <code>CHANGE FONT</code>
 
