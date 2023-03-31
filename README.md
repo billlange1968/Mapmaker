@@ -225,7 +225,7 @@
 
 <code>RUN FONT EDITOR</code>
 
-<p>This selection isn’t active in this version of <i>Mapmaker</i>. Choosing this selection has no effect other than to reset the MENU pointer at EDIT MAP. It’s included because the option to move back and forth quickly and easily between <i>Mapmaker</i> and a character editor program is often desirable when you're designing the characters as they’re needed, rather than all at once before map editing commences. The option is inactive, in part, because its exact form depends on the character editor program in use, and in part because alterations are usually required in the editor program to optimize the rotation between it and <i>Mapmaker</i>. See the section titled "Character Sets" for further information</p>.
+<p>This selection isn’t active in this version of <i>Mapmaker</i>. Choosing this selection has no effect other than to reset the MENU pointer at EDIT MAP. It’s included because the option to move back and forth quickly and easily between <i>Mapmaker</i> and a character editor program is often desirable when you're designing the characters as they’re needed, rather than all at once before map editing commences. The option is inactive, in part, because its exact form depends on the character editor program in use, and in part because alterations are usually required in the editor program to optimize the rotation between it and <i>Mapmaker</i>. See the section titled "Character Sets" for further information.</p>
 
 <code>CHANGE COLOR REGISTERS</code>
 
@@ -264,7 +264,7 @@
 
 <strong>Figure 3: North Coast Characters</strong>
 
-<p>To accomplish the <i>Mapmaker</i> technique, you create a variant character set with symbolic and cartographic shapes, then load that shape table into RAM, point to it, and start plugging in characters in a multiscreen GRAPHICS 2 + 16 (i.e., full-screen) display. <p>Mapmaker</p> provides an all-purpose mapping character set (the file is named ALLPRPS.SET) for you to experiment with. However, the full power of <p>Mapmaker</p> comes into play when you use a character editor program to create your own redefined character set.</p>
+<p>To accomplish the <i>Mapmaker</i> technique, you create a variant character set with symbolic and cartographic shapes, then load that shape table into RAM, point to it, and start plugging in characters in a multiscreen GRAPHICS 2 + 16 (i.e., full-screen) display. <i>Mapmaker</i> provides an all-purpose mapping character set (the file is named ALLPRPS.SET) for you to experiment with. However, the full power of <p>Mapmaker</p> comes into play when you use a character editor program to create your own redefined character set.</p>
 
 <p><i>Mapmaker</i> uses GRAPHICS 2 for two reasons. First, GRAPHICS 1 and 2 are five-color modes, compared to GRAPHICS 0, which is only a 1 1 /2-color mode. Second, Mapmaker uses GRAPHICS 2 rather than 1 because GRAPHICS 2 characters appear square on the screen whereas GRAPHICS 1 characters appear rectangular. The GRAPHICS 2 characters fill a larger area of screen per character, and thus use the least amount of memory per screen display.</p>
 
