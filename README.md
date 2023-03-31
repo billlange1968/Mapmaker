@@ -252,12 +252,9 @@
 <p>Text modes, on the other hand, use relatively little screen memory, because each byte now names a text character. Individual text characters on the screen comprise an area of 64 pixels (an 8x8 area); hence much less memory is needed to fill the screen. When operating in a text mode, the screen display system reads each byte of screen memory and uses the value found to locate an eight-byte shape in a table of character shapes. The 64 bits of this byte group describe the appearance of the text character on the screen. For example, Figure 1 shows the shape of the letter "R" in standard ATARI text format.</p>
 
 <p>
-
 <img width="98" alt="atascii-R" src="https://user-images.githubusercontent.com/3913623/229177667-1dc0b740-65a3-437f-86af-6b5c370fd573.png">
- 
 <strong>Figure 1: "R" in standard ATARI text format</strong>
-
- </p>
+</p>
 
 <p>The standard text character shape table is stored in a 1K area of the 10K ROM Operating System. One byte in RAM, address 756 ($2F4 hex), and referred to as CHBAS, is a "pointer" to the table of text shapes. This means that location 756 contains the high byte of the two-byte address where the shape table begins. The shape table starts at location 57344 ($E000) and so the value stored in location 756 is 224 ($E0), which is 57344 divided by 256. If you were to change the address stored in CHBAS, you would be telling the computer to look elsewhere to find the shape table. This lets you create a table of alternate character shapes, store that table in a 1K area of RAM, and tell the ATARI to use that set of shapes for displaying text on the screen.</p>
 
