@@ -333,6 +333,14 @@
 
 <p><i>De Re ATARI</i> has something to say about fine scrolling, but you have to see it in action to really learn how to use it. SCROLL is in this manual because you have to understand the technique before you can apply your maps to other applications. I hope it becomes a little clearer to those of you who choose to delve more deeply into your computer’s capabilities.</p>
 
+<h2>Appendix A: <i>Mapmaker</i> ATARI BASIC Source Code</h2>
+
+<p>
+
+![mapmaker bas](https://user-images.githubusercontent.com/3913623/229140353-dfc9eb3d-5e41-47c7-9344-e2f099f2894d.png)
+
+</p>
+ 
 <h2>Bibliography</h2>
 
 <p>The following works can help users wanting to learn more about the concepts used in <i>Mapmaker</i>. Not included are the many fine articles that have appeared in periodicals that focus on the ATARI Computer. Sources are still scanty, but the list is growing.</p>
