@@ -264,11 +264,11 @@
 
 <strong>Figure 3: North Coast Characters</strong>
 
-<p>To accomplish the <i>Mapmaker</i> technique, you create a variant character set with symbolic and cartographic shapes, then load that shape table into RAM, point to it, and start plugging in characters in a multiscreen GRAPHICS 2 + 16 (i.e., full-screen) display. <i>Mapmaker</i> provides an all-purpose mapping character set (the file is named ALLPRPS.SET) for you to experiment with. However, the full power of <p>Mapmaker</p> comes into play when you use a character editor program to create your own redefined character set.</p>
+<p>To accomplish the <i>Mapmaker</i> technique, you create a variant character set with symbolic and cartographic shapes, then load that shape table into RAM, point to it, and start plugging in characters in a multiscreen GRAPHICS 2 + 16 (i.e., full-screen) display. <i>Mapmaker</i> provides an all-purpose mapping character set (the file is named ALLPRPS.SET) for you to experiment with. However, the full power of <i>Mapmaker</i> comes into play when you use a character editor program to create your own redefined character set.</p>
 
 <p><i>Mapmaker</i> uses GRAPHICS 2 for two reasons. First, GRAPHICS 1 and 2 are five-color modes, compared to GRAPHICS 0, which is only a 1 1 /2-color mode. Second, Mapmaker uses GRAPHICS 2 rather than 1 because GRAPHICS 2 characters appear square on the screen whereas GRAPHICS 1 characters appear rectangular. The GRAPHICS 2 characters fill a larger area of screen per character, and thus use the least amount of memory per screen display.</p>
 
-<p>In GRAPHICS 2, only 64 of the 128 character shapes are available for use because two bits of the byte that stores the character "name" value are used to denote the color the character should be displayed in. The remaining six bits provide for a range of values from 0 to 63. Thus, a given map in <p>Mapmaker</p> is limited to 64 different shapes. Usually, this is more than enough.</p>
+<p>In GRAPHICS 2, only 64 of the 128 character shapes are available for use because two bits of the byte that stores the character "name" value are used to denote the color the character should be displayed in. The remaining six bits provide for a range of values from 0 to 63. Thus, a given map in <i>Mapmaker</i> is limited to 64 different shapes. Usually, this is more than enough.</p>
 
 <p>For more information about redefined character sets, see the BIBLIOGRAPHY. A thorough understanding of this facet of the ATARI Computer's design is critical to optimal use of <i>Mapmaker</i>.</p>
 
@@ -276,7 +276,7 @@
 
 <p>The magic ingredient in <i>Mapmaker</i> displays is the redefined character set. The section titled “Understanding Redefined Text Displays" briefly explains the technique. You can obtain more information from some of the literature mentioned in the BIBLIOGRAPHY. This section addresses facets of redefined character sets of particular importance in using <i>Mapmaker</i>.</p>
  
-<p>You can't create new character sets with <i>Mapmaker</i>. For that you need a character set editor. <i>Instedit</i>, the character set editor available through APX, creates files with a filename extender of "SET" that <i>Mapmaker</i> accepts as character sets. Another good editor is <i><a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">Fontedit</a></i>, which is part of IRIDIS #2, published by The Code Works. <i>Mapmaker</i> accepts files created by Fontedit. These use "FNT" as a filename extender. You may prefer yet another character editor. To be usable by <i>Mapmaker</i>, a character set file must have the following characteristics:</p>
+<p>You can't create new character sets with <i>Mapmaker</i>. For that you need a character set editor. <i>Instedit</i>, the character set editor available through APX, creates files with a filename extender of "SET" that <i>Mapmaker</i> accepts as character sets. Another good editor is <i><a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">Fontedit</a></i>, which is part of <i><a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">IRIDIS #2</a></i>, published by The Code Works. <i>Mapmaker</i> accepts files created by <i>Fontedit</i>. These use "FNT" as a filename extender. You may prefer yet another character editor. To be usable by <i>Mapmaker</i>, a character set file must have the following characteristics:</p>
 
 <p>1. The filename must have the extender "SET" or "FNT".</p>
 <p>2. The file must be a 1K binary format file of character shapes in the same order as they appear in the ROM OS.</p>
@@ -299,7 +299,7 @@
 
 <p>In sum, a map is only as good as its character set. The more creative your character set, the more original and appealing will be your map. <i>Mapmaker</i> encourages experimentation because it’s so easy to use.</p>
 
-<h3>Option 3: RUN FONT EDITOR</h3>
+<h3>Option 3: <code>RUN FONT EDITOR</code></h3>
 
 <p>In the description of the MENU, the third option, RUN FONT EDITOR, is inactive. Inquisitive users will discover that lines 7190 and 7195 of MAPMAKER.BAS contain REM lines with code for activating this MENU item. You can implement them by removing the REM's and inserting the name of your character editor program in line 7195. If it were this easy, however, the choice would have been made active. In reality, the task is more difficult. Some modification will probably be necessary to your character set editor program before this transition works smoothly. The goal is to have the editor program come up with the current redefined font already accessible for further editing. The editor program should also provide a quick return to <i>Mapmaker</i>. The solution isn’t in this manual. You’ll need to devise the proper code for linking the two programs.</p>
 
