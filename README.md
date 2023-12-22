@@ -105,9 +105,6 @@
 
 
 ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/8127f4ec-e2ef-4b1b-9cec-9a1625de4d22)
-
-
-![image](https://github.com/billlange1968/Mapmaker/assets/3913623/60b24526-0853-44e1-9c84-3dd31b4705ed)
 <br/>
 <strong><i>ALLPRPS.SET Loaded Into Instedit Character Set Editor By Sheldon Leemon</i></strong>
 
