@@ -103,6 +103,10 @@
 
 <p>Ass you move the cursor around, notice how the cursor highlights the shape of individual map characters. This points out how a map is a set of redefined characters placed side by side. The concept is quite simple once you get used to it. Instead of letters on the screen, we have map characters --- trees, rivers, and mountains. The shapes are contained on a diskette file called ALLPRPS.SET, which loaded into the computer during PROGRAM INITIALIZATION.</p>
 
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/60b24526-0853-44e1-9c84-3dd31b4705ed)
+<br/>
+<strong><i>ALLPRPS.SET Loaded Into Instedit Character Set Editor By Sheldon Leemon</i></strong>
+
 <p>Now, let's see how these characters are put on the screen. Position the character in an open space. The cursor is now just a blinking square. Press the <code>START</code> key. The cursor stops blinking. Next, press the semicolon (;) key. Voila! A tree. Press the <code>START</code> key again. The tree stops blinking. Now press the equal sign (=) key. Presto! Two mountains. Move the cursor away. The mountains remain, but they are blue. We want gold mountains, so position the cursor on the mountains and press the <code>START</code> key again. You see by now that this tells <i>Mapmaker</i> you want to enter a new character at the cursor location. Before you press a key, press th ATARI logo (inverse video) key. Now press the "." key. The I (INVERSE video) indicator shows ON. Move the cursor away, and !Shazam! the mountains are gold. That's all there is to it. Plug in characters at will. To remove those mountains, enter a blank character by pressing the space bar. To learn more about character sets and colors, read the sections titled "Character Sets" and "Color Registers".</p>
 
 <h3>The <i>Mapmaker</i> Menu</h3>
