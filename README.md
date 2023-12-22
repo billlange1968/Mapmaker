@@ -103,6 +103,10 @@
 
 <p>Ass you move the cursor around, notice how the cursor highlights the shape of individual map characters. This points out how a map is a set of redefined characters placed side by side. The concept is quite simple once you get used to it. Instead of letters on the screen, we have map characters --- trees, rivers, and mountains. The shapes are contained on a diskette file called ALLPRPS.SET, which loaded into the computer during PROGRAM INITIALIZATION.</p>
 
+
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/8127f4ec-e2ef-4b1b-9cec-9a1625de4d22)
+
+
 ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/60b24526-0853-44e1-9c84-3dd31b4705ed)
 <br/>
 <strong><i>ALLPRPS.SET Loaded Into Instedit Character Set Editor By Sheldon Leemon</i></strong>
