@@ -159,6 +159,15 @@
 </p>
 
 <p>Most users have seen displays using the larger multicolor text modes. In BASIC, these are the mode GRAPHICS 1 and 2. By using GRAPHICS 2, in particular, a single text character can fill an 8x8 pix area of the screen. By redefining text characters so that they become portions of a picture or map display, a small allotment of screen memory can hold a truly impressive multiscreen display. Anyone who has seen the program <i><a href="http://www.atarimania.com/game-atari-400-800-xl-xe-eastern-front-1941_5986.html">Eastern Front (1941)</a></i> can attest to the remarkable detail obtainable from a small amount of screen display memory. The multiscreen map, plus extensive game logic, of <i>Eastern Front</i> requires only 16K of memory.<p> 
+
+<p>  
+ 
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/f31de226-2965-4c83-aeb2-081cdfcad9d5)
+<br/>
+<strong><i>Getaway</i></strong>  
+
+</p>
+
  
 <p><i>Mapmaker</i> lets you make multiscreen displays using redefined GRAPHCIS 2 characters. Without <i>Mapmaker</i>, to create such a display, you'd have to arduously prepare a string of character names which, when displayed through an appropriate display list, would result in the desired map appearing on the screen.</p>
  
@@ -350,6 +359,7 @@
 
 <h2>Appendix B: Character Set Data Statements</h2>  
 <h3>ALLPRPS.SET Data Statements</h3>
+<pre>
 1000 DATA 0,0,0,0,0,0,0,0,16,112,64,220,116,12,24,48,16,24,8,24,48,32,48,24  
 1010 DATA 16,24,28,204,108,56,0,0,16,48,56,235,110,6,0,0,0,0,16,216,120,24,12,24  
 1020 DATA 16,24,14,31,25,12,12,24,0,0,224,179,58,14,4,0,0,0,195,199,110,56,24,16  
@@ -393,6 +403,7 @@
 1400 DATA 0,0,102,60,24,60,102,0,0,0,102,102,102,62,12,120,0,0,126,12,24,48,126,0  
 1410 DATA 0,24,60,126,126,24,60,0,24,24,24,24,24,24,24,24,0,126,120,124,110,102,6,0  
 1420 DATA 8,24,56,120,56,24,8,0,16,24,28,30,30,28,24,16  
+</pre>
 
 <h2>Appendix C: Character Set Editors</h2> 
 <a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a>  
