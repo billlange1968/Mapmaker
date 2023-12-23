@@ -7,7 +7,7 @@
   <strong><i>APX Mapmaker by Stephen W. Hall</i></strong>
 
 </p>
-<i><bold>Note</bold>: When using <i>Mapmaker</i> with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
+<i><b>Note</b>: When using <i>Mapmaker</i> with <a href="https://www.virtualdub.org/altirra.html">Altirra</a>, use the ATARI 400/800 configuration with ATARI BASIC Version B.</i>
   
 <h2>Introduction</h2>
 
