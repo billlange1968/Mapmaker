@@ -406,10 +406,10 @@
 </pre>
 
 <h2>Appendix C: Character Set Editors</h2> 
-<a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a>  
-<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">Fontedit</a>  
-<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-graphic-generator_20523.html">Graphics Generator</a>  
-<a href="https://archive.org/details/1983-02-compute-magazine/page/n155/mode/1up">SuperFont Plus</a>  
+<a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a><br/>    
+<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">Fontedit</a><br/>    
+<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-graphic-generator_20523.html">Graphics Generator</a><br/>    
+<a href="https://archive.org/details/1983-02-compute-magazine/page/n155/mode/1up">SuperFont Plus</a><br/>    
  
 <h2>Bibliography</h2>
 
