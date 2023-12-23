@@ -348,8 +348,8 @@
 
 </p>
 
-<h2>Appendix B: ALLPRPS.SET Data Statements</h2>  
-
+<h2>Appendix B: Character Set Data Statements</h2>  
+<h3>ALLPRPS.SET Data Statements</h3>
 1000 DATA 0,0,0,0,0,0,0,0,16,112,64,220,116,12,24,48,16,24,8,24,48,32,48,24  
 1010 DATA 16,24,28,204,108,56,0,0,16,48,56,235,110,6,0,0,0,0,16,216,120,24,12,24  
 1020 DATA 16,24,14,31,25,12,12,24,0,0,224,179,58,14,4,0,0,0,195,199,110,56,24,16  
@@ -394,6 +394,8 @@
 1410 DATA 0,24,60,126,126,24,60,0,24,24,24,24,24,24,24,24,0,126,120,124,110,102,6,0  
 1420 DATA 8,24,56,120,56,24,8,0,16,24,28,30,30,28,24,16  
 
+<h2>Appendix C: Character Set Editors</h2> 
+<a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a>  
 
  
 <h2>Bibliography</h2>
