@@ -396,7 +396,8 @@
 
 <h2>Appendix C: Character Set Editors</h2> 
 <a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a>  
-<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">FontEdit</a> 
+<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-iridis-2_29794.html">Fontedit</a>  
+<a href="http://www.atarimania.com/utility-atari-400-800-xl-xe-graphic-generator_20523.html">Graphics Generator</a>  
  
 <h2>Bibliography</h2>
 
