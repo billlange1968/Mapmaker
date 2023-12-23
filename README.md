@@ -154,7 +154,7 @@
  
 ![eastern-front-1941-crimea](https://user-images.githubusercontent.com/3913623/228945344-c3442434-39e9-404a-88c0-d4845ce3f429.png)
 <br/>
-<strong><i>Eastern Front (1941)</i></strong>
+<strong><i>Eastern Front (1941) by Chris Crawford</i></strong>
 
 </p>
 
@@ -164,7 +164,7 @@
  
 ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/f31de226-2965-4c83-aeb2-081cdfcad9d5)
 <br/>
-<strong><i>Getaway</i></strong>  
+<strong><i>Getaway! by Mark Reid</i></strong>  
 
 </p>
 
