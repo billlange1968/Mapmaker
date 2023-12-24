@@ -414,7 +414,12 @@
 1420 DATA 8,24,56,120,56,24,8,0,16,24,28,30,30,28,24,16  
 </pre>
 
-<h3>WIZARD.FNT Data Statements</h3>
+<h3>WIZARD.FNT</h3>
+<p>
+
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/0c047fed-bed9-4db8-92e7-154e09189d55)  
+ <strong>WIZARD.FNT Characters 0-118 In Graphics Mode 1+16</strong> 
+</p>
 <pre>
 1000 DATA 0,0,0,0,0,0,0,0,255,255,255,255,255,255,255,255,85,127,93,127,127,99,99,99
 1010 DATA 83,219,3,235,8,224,14,238,192,224,112,58,28,14,22,0,32,112,248,0,8,28,62,0
