@@ -366,8 +366,7 @@
 <p>
 
  ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/fda0343b-0a39-4b20-bbb3-c13a0f57cb4b)  
- 
-<br/>
+ <br/>
 <strong>ALLPRPS.SET Characters 0-118 In Graphics Mode 1+16</strong> 
 </p>
 <pre>
