@@ -366,8 +366,7 @@
 <p>
 
  ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/fda0343b-0a39-4b20-bbb3-c13a0f57cb4b)  
- <br/>
-<strong>ALLPRPS.SET Characters 0-118 In Graphics Mode 1+16</strong> 
+ <strong>ALLPRPS.SET Characters 0-118 In Graphics Mode 1+16</strong> 
 </p>
 <pre>
 1000 DATA 0,0,0,0,0,0,0,0,16,112,64,220,116,12,24,48,16,24,8,24,48,32,48,24  
