@@ -467,6 +467,11 @@
 </pre>
 
 <h3>NORTH5.FNT Data Statements</h3>
+<p>
+
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/cbddb176-931c-4144-8169-e599b65be498)  
+ <strong>NORTH5.FNT Characters 0-118 In Graphics Mode 1+16</strong> 
+</p>
 <pre>
 1000 DATA 0,0,0,0,0,0,0,0,60,102,219,195,255,90,36,24,255,129,129,231,231,102,60,24
 1010 DATA 255,189,153,195,219,126,60,24,255,189,153,219,195,102,60,24,255,231,231,153,153,102,36,24
