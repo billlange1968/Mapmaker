@@ -360,7 +360,7 @@
 
 <p>  
 
-<h2>Appendix B: Character Set Data Statements</h2>  
+<h2>Appendix B: Included Character Sets</h2>  
 <p>The Mapmaker disk contains the following character set files: ALLPRPS.SET, WIZARD.FNT, NORTH5.FNT, MIDDL5.FNT, SOUTH5.FNT, and WFTFNT.FNT.</p>
 <h3>ALLPRPS.SET</h3>
 <p>
