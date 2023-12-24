@@ -466,7 +466,7 @@
 1420 DATA 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 </pre>
 
-<h3>NORTH5.FNT Data Statements</h3>
+<h3>NORTH5.FNT</h3>
 <p>
 
 ![image](https://github.com/billlange1968/Mapmaker/assets/3913623/cbddb176-931c-4144-8169-e599b65be498)  
@@ -518,8 +518,32 @@
 1420 DATA 8,24,56,120,56,24,8,0,16,24,28,30,28,24,16,0
 </pre>
 
+<h3>MIDDL5.FNT</h3>
+<p>
 
 
+ <strong>MIDDL5.FNT Characters 0-118 In Graphics Mode 1+16</strong> 
+</p>
+<pre>
+</pre>
+
+<h3>SOUTH5.FNT</h3>
+<p>
+
+
+ <strong>SOUTH5.FNT Characters 0-118 In Graphics Mode 1+16</strong> 
+</p>
+<pre>
+</pre>
+
+<h3>WFTFNT.FNT</h3>
+<p>
+
+
+ <strong>WFTFNT.FNT Characters 0-118 In Graphics Mode 1+16</strong> 
+</p>
+<pre>
+</pre>
 
 <h2>Appendix C: Character Set Editors</h2> 
 <a href="https://http://www.atarimania.com/utility-atari-400-800-xl-xe-instedit_28869.html">Instedit</a><br/>    
