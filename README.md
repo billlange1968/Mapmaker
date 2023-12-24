@@ -359,7 +359,11 @@
 
 <h2>Appendix B: Character Set Data Statements</h2>  
 <p>The Mapmaker disk contains the following character set files: ALLPRPS.SET, WIZARD.FNT, NORTH5.FNT, MIDDL5.FNT, SOUTH5.FNT, and WFTFNT.FNT.</p>
-<h3>ALLPRPS.SET Data Statements</h3>
+<h3>ALLPRPS.SET</h3>
+<p>
+![image](https://github.com/billlange1968/Mapmaker/assets/3913623/7d3e802d-7cba-4e2b-b91e-0b95dfff4915)
+<strong>ALLPRPS.SET Characters 0-124 And 126-127 In Graphics Mode 2+16</strong> 
+</p>
 <pre>
 1000 DATA 0,0,0,0,0,0,0,0,16,112,64,220,116,12,24,48,16,24,8,24,48,32,48,24  
 1010 DATA 16,24,28,204,108,56,0,0,16,48,56,235,110,6,0,0,0,0,16,216,120,24,12,24  
