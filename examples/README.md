@@ -11,17 +11,16 @@ game development: they don't edit files or depend on Mapmaker's SCROLL.OBJ.
 | 6502 assembly (MADS) | [mapview.asm](mapview.asm) | Atari 8-bit |
 | Python 3.10+ | [mapview.py](mapview.py) | Modern desktop or CLI |
 
-**Status:** initial development prototypes. Python parsing, raster rendering,
-camera math, fixture validation, and DOS 2.0S ATR round-trip verification pass
-host-side tests. Bill compiled and ran the Action! prototype in an Atari
-environment and confirmed loading the 48 × 48 test map and advancing past
-the font file prompt. Entering bank 0 initially triggered CIO Error 137
-(truncated record); v0.1.1 widens the input buffer and awaits a retest.
-Action! scrolling, FastBasic and assembly compilation/runtime, and ANTIC
-timing still need verification. The Python interactive viewer was successfully run and scrolled by
-Bill Lange on Windows with Python 3.14 and pygame-ce (December 20, 2026).
-Gamepad-specific testing and compatibility with original APX maps are still
-pending. No native XEX binaries are claimed or included.
+**Status:** working viewer prototypes; Python and Action! interactive scrolling
+are confirmed by Bill Lange (December 20, 2026). Python runs on Windows with
+Python 3.14 and pygame-ce. Action! runs in Altirra/x64 4.40, XL ATOS NTSC / 64K,
+using H:TEST.MAP and H:TEST.SET and keyboard arrows mapped to joystick 1.
+The original bank prompt reported CIO Error 137; v0.1.1 increases the input buffer,
+and Bill subsequently reported successful scrolling. Diagonal/boundary/fire-exit,
+physical joystick and original APX map tests remain pending. FastBasic and
+6502 assembly compilation and runtime testing remain pending. Python parsing,
+raster rendering, camera math, fixture validation and DOS 2.0S ATR round-trip
+verification pass host-side checks. No native XEX binaries are included.
 
 ## Shared file format
 
@@ -61,10 +60,23 @@ R
 ```
 
 Enter D2:TEST.MAP and D2:TEST.SET when asked. Select bank 0. Joystick 1
-pans; fire exits. If v0.1 reports Error 137 at the font bank prompt, use
-v0.1.1 (the input buffer now has room for the digit and end-of-line),
-recompile, and retest. The filename defaults are the original APX filenames
-D:DEMO.MAP and D:ALLPRPS.SET.
+pans; fire exits. In Altirra, map the keyboard arrows to joystick 1 and
+use H:TEST.MAP and H:TEST.SET if the files are served by the host device.
+Bill successfully tested this configuration with the 48 × 48 test map.
+
+If v0.1 reports Error 137 at the font bank prompt, use v0.1.1 and
+recompile (the input buffer now has room for the digit and end-of-line).
+The filename defaults are the original APX filenames D:DEMO.MAP and
+D:ALLPRPS.SET.
+
+![Action! Mapmaker viewer running in Altirra](action-viewer-altirra.webp)
+
+*Screenshot supplied by Bill Lange, December 20, 2026: Altirra/x64 4.40,
+XL ATOS NTSC / 64K. The map displays correctly and scrolling was confirmed
+via keyboard arrows mapped to joystick input.*
+
+See the [Action! Mapmaker Viewer wiki](https://github.com/billlange1968/Mapmaker/wiki/Action-Mapmaker-Viewer)
+for setup, controls, technical details and remaining test cases.
 
 ## FastBasic
 
