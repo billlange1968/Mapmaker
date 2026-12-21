@@ -1,0 +1,361 @@
+; MAPVIEW.ACT - APX Mapmaker viewer for OSS Action!
+; Draft 0.1.1 - Atari 8-bit, 48K+ recommended
+; Joystick 1 pans; fire exits. No files are modified.
+
+BYTE ARRAY mapData(8192), arena(3200)
+BYTE ARRAY hdr(7), fileName(64), cioName(64)
+BYTE ARRAY savedColors(5)
+BYTE ARRAY osColors=$02C4
+BYTE ARRAY hwColors=$D016
+CARD ARRAY viewBuf(2), viewList(2)
+
+; IOCB #1 ($0340 + $10). Reserve this channel.
+BYTE cioCmd=$0352, cioStatus=$0353
+CARD cioBuffer=$0354, cioLength=$0358
+BYTE cioAux1=$035A, cioAux2=$035B
+
+; ANTIC / OS registers
+BYTE dmaShadow=$022F, dmaCtl=$D400
+CARD listShadow=$0230, listCtl=$D402
+BYTE fontShadow=$02F4, fontCtl=$D409
+BYTE hscroll=$D404, vscroll=$D405
+BYTE vcount=$D40B
+
+CARD mapW,mapH,mapSize,fontBase
+CARD camX,camY,maxX,maxY
+CARD oldTileX,oldTileY
+CARD savedList
+BYTE bank,active,savedDMA,savedFont
+BYTE ioError,extraByte
+
+PROC CIO1()
+  ; LDX #$10 : JSR $E456 (OS CIOV)
+  [$A2 $10 $20 $56 $E4]
+RETURN
+
+PROC CloseFile()
+  cioCmd=12
+  CIO1()
+RETURN
+
+BYTE FUNC OpenRead(BYTE ARRAY fname)
+  BYTE i,n
+  ; Convert Action! length-prefixed name into
+  ; an ATASCII EOL-terminated CIO filename.
+  n=fname(0)
+  FOR i=1 TO n DO
+    cioName(i-1)=fname(i)
+  OD
+  cioName(n)=155
+  CloseFile()
+  cioCmd=3
+  cioAux1=4
+  cioAux2=0
+  cioBuffer=cioName
+  cioLength=0
+  CIO1()
+  ioError=cioStatus
+  IF ioError>=128 THEN RETURN(0) FI
+RETURN(1)
+
+BYTE FUNC ReadExact(CARD dest,n)
+  ; CIO command 7: binary GET CHARACTERS.
+  cioCmd=7
+  cioBuffer=dest
+  cioLength=n
+  CIO1()
+  ioError=cioStatus
+  IF ioError>=128 THEN RETURN(0) FI
+  IF cioLength<>n THEN RETURN(0) FI
+RETURN(1)
+
+BYTE FUNC AtEOF()
+  ; No bytes beyond the documented record.
+  cioCmd=7
+  cioBuffer=@extraByte
+  cioLength=1
+  CIO1()
+  ioError=cioStatus
+  IF ioError=136 AND cioLength=0 THEN
+    RETURN(1)
+  FI
+RETURN(0)
+
+PROC FileError()
+  Print("CIO status: ")
+  PrintBE(ioError)
+  CloseFile()
+RETURN
+
+PROC SetupMemory()
+  ; Align font to 1K. Everything lives in our arrays.
+  ; Buffers are 512-byte aligned, hence neither can
+  ; cross a 4K ANTIC video-memory boundary.
+  fontBase=(arena+1023)&$FC00
+  viewBuf(0)=fontBase+1024
+  viewBuf(1)=fontBase+1536
+  ; Lists are each inside a single 1K ANTIC region.
+  viewList(0)=fontBase+2048
+  viewList(1)=fontBase+2112
+RETURN
+
+BYTE FUNC LoadMap()
+  IF OpenRead(fileName)=0 THEN
+    PrintE("Cannot open map.")
+    FileError()
+    RETURN(0)
+  FI
+  IF ReadExact(hdr,7)=0 THEN
+    PrintE("Incomplete map header.")
+    FileError()
+    RETURN(0)
+  FI
+  mapW=hdr(0)
+  mapH=hdr(1)
+  ; Width even 22..128; height 13..255.
+  IF mapW<22 OR mapW>128 OR (mapW&1)<>0 OR mapH<13 THEN
+    PrintE("Invalid Mapmaker dimensions.")
+    CloseFile()
+    RETURN(0)
+  FI
+  mapSize=mapW*mapH
+  IF mapSize>8192 THEN
+    PrintE("Map exceeds 8192 bytes.")
+    CloseFile()
+    RETURN(0)
+  FI
+  IF ReadExact(mapData,mapSize)=0 THEN
+    PrintE("Incomplete map data.")
+    FileError()
+    RETURN(0)
+  FI
+  IF AtEOF()=0 THEN
+    PrintE("Unexpected map file length.")
+    FileError()
+    RETURN(0)
+  FI
+  CloseFile()
+  Print("Map loaded: ")
+  PrintC(mapW)
+  Print(" x ")
+  PrintCE(mapH)
+RETURN(1)
+
+BYTE FUNC LoadFont()
+  IF OpenRead(fileName)=0 THEN
+    PrintE("Cannot open character set.")
+    FileError()
+    RETURN(0)
+  FI
+  IF ReadExact(fontBase,1024)=0 THEN
+    PrintE("Character set must contain 1024 bytes.")
+    FileError()
+    RETURN(0)
+  FI
+  IF AtEOF()=0 THEN
+    PrintE("Unexpected character-set length.")
+    FileError()
+    RETURN(0)
+  FI
+  CloseFile()
+RETURN(1)
+
+PROC BuildList(BYTE which)
+  BYTE ARRAY dl
+  CARD a
+  BYTE i,p
+  dl=viewList(which)
+  dl(0)=$70
+  dl(1)=$70
+  dl(2)=$70
+  p=3
+  a=viewBuf(which)
+  ; ANTIC mode 7 + LMS + HSCROL + VSCROL = $77.
+  ; 12 main rows of 16 scan lines each, plus a
+  ; terminating mode line for vertical fine scroll.
+  FOR i=0 TO 12 DO
+    IF i=12 THEN
+      dl(p)=$57 ; LMS + HSCROL, no VSCROL
+    ELSE
+      dl(p)=$77
+    FI
+    dl(p+1)=a&255
+    dl(p+2)=a RSH 8
+    p==+3
+    a==+32
+  OD
+  dl(p)=$41 ; JVB loops to this list next frame
+  a=viewList(which)
+  dl(p+1)=a&255
+  dl(p+2)=a RSH 8
+RETURN
+
+PROC FillView(BYTE which,CARD tx,ty)
+  CARD r,remaining,n,src,dst
+  ; ANTIC normal width is 20 mode-7 characters.
+  ; HSCROL opens a wide fetch of 24 bytes. Use
+  ; 32-byte rows: a guard byte, 20 visible tiles,
+  ; the next tile for smooth motion, then padding.
+  ; Glyph 0 is used as padding; the bottom edge
+  ; can expose one guard scan line at max scroll.
+  SetBlock(viewBuf(which),512,0)
+  remaining=mapW-tx
+  n=21
+  IF remaining<n THEN n=remaining FI
+  src=mapData+ty*mapW+tx
+  dst=viewBuf(which)+1
+  FOR r=0 TO 12 DO
+    IF ty+r<mapH THEN
+      MoveBlock(dst,src,n)
+    FI
+    src==+mapW
+    dst==+32
+  OD
+RETURN
+
+PROC WaitBlank()
+  ; VCOUNT counts half scan lines. 120 is line
+  ; 240, after our map on both NTSC and PAL.
+  ; Wait for a fresh blanking interval.
+  WHILE vcount>=120 DO OD
+  WHILE vcount<120 DO OD
+RETURN
+
+PROC ShowView(BYTE which)
+  ; At HSCROL=8, buffer byte 1 is left edge.
+  ; Increasing camera X shifts map left.
+  hscroll=8-(camX&7)
+  vscroll=camY&15
+  listShadow=viewList(which)
+  listCtl=listShadow
+RETURN
+
+PROC StartDisplay()
+  BYTE i
+  savedDMA=dmaShadow
+  savedList=listShadow
+  savedFont=fontShadow
+  FOR i=0 TO 4 DO
+    savedColors(i)=osColors(i)
+  OD
+  BuildList(0)
+  BuildList(1)
+  camX=0
+  camY=0
+  active=0
+  oldTileX=0
+  oldTileY=0
+  FillView(0,0,0)
+  WaitBlank()
+  dmaShadow=0
+  dmaCtl=0
+  ; Mode 7 character bank is 512 bytes.
+  fontShadow=(fontBase RSH 8)+bank*2
+  fontCtl=fontShadow
+  FOR i=0 TO 4 DO
+    osColors(i)=hdr(i+2)
+    hwColors(i)=hdr(i+2)
+  OD
+  ShowView(0)
+  dmaShadow=34 ; normal playfield + display DMA
+  dmaCtl=34
+RETURN
+
+PROC StopDisplay()
+  BYTE i
+  WaitBlank()
+  dmaShadow=0
+  dmaCtl=0
+  listShadow=savedList
+  listCtl=savedList
+  fontShadow=savedFont
+  fontCtl=savedFont
+  hscroll=0
+  vscroll=0
+  FOR i=0 TO 4 DO
+    osColors(i)=savedColors(i)
+    hwColors(i)=savedColors(i)
+  OD
+  dmaShadow=savedDMA
+  dmaCtl=savedDMA
+RETURN
+
+PROC PanMap()
+  BYTE joy,nextBuf
+  CARD tx,ty
+  ; X uses color clocks (8 per tile).
+  ; Y uses scan lines (16 per tile).
+  maxX=(mapW-20)*8
+  maxY=(mapH-12)*16
+  DO
+    IF Strig(0)=0 THEN EXIT FI
+    joy=Stick(0)
+    ; Active-low joystick direction bits.
+    IF (joy&4)=0 AND camX>0 THEN
+      camX==-1
+    FI
+    IF (joy&8)=0 AND camX<maxX THEN
+      camX==+1
+    FI
+    IF (joy&1)=0 AND camY>0 THEN
+      camY==-2 ; 2 scan lines per frame
+    FI
+    IF (joy&2)=0 AND camY<maxY THEN
+      camY==+2
+    FI
+
+    tx=camX RSH 3
+    ty=camY RSH 4
+    nextBuf=active
+    ; Update the inactive buffer only when the
+    ; camera crosses a tile boundary.
+    IF tx<>oldTileX OR ty<>oldTileY THEN
+      nextBuf=1-active
+      FillView(nextBuf,tx,ty)
+      oldTileX=tx
+      oldTileY=ty
+    FI
+    WaitBlank()
+    ShowView(nextBuf)
+    active=nextBuf
+  OD
+RETURN
+
+PROC Main()
+  BYTE ARRAY response(64)
+  Graphics(0)
+  SetupMemory()
+  PrintE("APX MAPMAKER VIEWER")
+  PrintE("Action! prototype v0.1.1")
+  PrintE("")
+  PrintE("Map file [D:DEMO.MAP]:")
+  InputMD(0,fileName,48)
+  IF fileName(0)=0 THEN
+    SCopy(fileName,"D:DEMO.MAP")
+  FI
+  IF LoadMap()=0 THEN RETURN FI
+
+  PrintE("Font file [D:ALLPRPS.SET]:")
+  InputMD(0,fileName,48)
+  IF fileName(0)=0 THEN
+    SCopy(fileName,"D:ALLPRPS.SET")
+  FI
+  IF LoadFont()=0 THEN RETURN FI
+
+  PrintE("Font bank (0 or 1) [0]:")
+  ; Allow room for the typed digit and ATASCII end-of-line.
+  InputMD(0,response,48)
+  bank=0
+  IF response(0)>0 AND response(1)='1 THEN
+    bank=1
+  FI
+  PrintE("Joystick pans; fire exits.")
+  ; Avoid exiting on a held trigger at startup.
+  WHILE Strig(0)=0 DO OD
+  StartDisplay()
+  PanMap()
+  StopDisplay()
+  ; Wait for button release before leaving.
+  WHILE Strig(0)=0 DO OD
+  PrintE("Viewer finished.")
+RETURN
