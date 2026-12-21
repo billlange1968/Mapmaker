@@ -15,8 +15,10 @@ game development: they don't edit files or depend on Mapmaker's SCROLL.OBJ.
 camera math, fixture validation, and DOS 2.0S ATR round-trip verification pass
 host-side tests. The three native viewers have not yet been compiled or run on
 the Atari or Altirra; their ANTIC timing and toolchain compatibility still need
-testing. The Python interactive window also needs a pygame/gamepad smoke test.
-No native XEX binaries are claimed or included.
+testing. The Python interactive viewer was successfully run and scrolled by
+Bill Lange on Windows with Python 3.14 and pygame-ce (December 20, 2026).
+Gamepad-specific testing and compatibility with original APX maps are still
+pending. No native XEX binaries are claimed or included.
 
 ## Shared file format
 
@@ -28,7 +30,7 @@ and the upper 2 bits select one of the four text colors. Width is even,
 
 The matching SET supplies 128 glyphs at eight bytes apiece. A viewer
 selects bank 0 or 1 (64 glyphs each). The MAP does not identify its font
-or font bank. A custom font must be selected manually.
+or font bank. A custom font must be selected explicitly as the second argument.
 
 See the repository's main Mapmaker documentation for the original
 file format specification.
@@ -121,9 +123,26 @@ python mapview.py TEST.MAP TEST.SET --ppm preview.ppm
 To view/scroll interactively with the keyboard or a connected USB controller:
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: -r requirements.txt
 python mapview.py TEST.MAP TEST.SET --scale 3
 ```
+
+The GUI uses Pygame Community Edition (`pygame-ce`), which provides
+prebuilt wheels for Python 3.14 on Windows and retains the `import pygame`
+interface. If you already have regular pygame installed, do not install both
+packages in the same environment. You can verify the installation with
+`python -c "import pygame; print(pygame.version.ver)"`.
+
+Download the actual raw files from GitHub (or use Code → Download ZIP), not
+the HTML file-preview pages. TEST.MAP is 2,311 bytes and TEST.SET is 1,024
+bytes. Run the commands in a terminal, not at Python’s interactive prompt.
+
+![Mapmaker Python viewer running on Windows](python-viewer-windows.png)
+
+*Bill Lange’s successful Windows scrolling test, December 20, 2026.*
+
+See the [Python Mapmaker Viewer wiki](https://github.com/billlange1968/Mapmaker/wiki/Python-Mapmaker-Viewer)
+for a walkthrough and troubleshooting.
 
 Arrow keys/WASD or the first gamepad's left stick/D-pad pan the map.
 Escape or gamepad button 0 exits. Use `--bank 1` for the second font bank,

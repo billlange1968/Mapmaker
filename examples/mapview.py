@@ -102,7 +102,7 @@ def view(image: tuple[int,int,bytes], scale: int, fps: int) -> None:
     try:
         import pygame
     except ImportError as exc:
-        raise RuntimeError("Install pygame: python -m pip install pygame") from exc
+        raise RuntimeError("Install pygame-ce: python -m pip install --only-binary=:all: pygame-ce") from exc
     pygame.init()
     try:
         w,h,pixels = image
