@@ -1,5 +1,5 @@
 ; MAPVIEW.ACT - APX Mapmaker viewer for OSS Action!
-; Draft 0.1 - Atari 8-bit, 48K+ recommended
+; Draft 0.1.1 - Atari 8-bit, 48K+ recommended
 ; Joystick 1 pans; fire exits. No files are modified.
 
 BYTE ARRAY mapData(8192), arena(3200)
@@ -322,11 +322,11 @@ PROC PanMap()
 RETURN
 
 PROC Main()
-  BYTE ARRAY response(8)
+  BYTE ARRAY response(64)
   Graphics(0)
   SetupMemory()
   PrintE("APX MAPMAKER VIEWER")
-  PrintE("Action! prototype v0.1")
+  PrintE("Action! prototype v0.1.1")
   PrintE("")
   PrintE("Map file [D:DEMO.MAP]:")
   InputMD(0,fileName,48)
@@ -343,7 +343,8 @@ PROC Main()
   IF LoadFont()=0 THEN RETURN FI
 
   PrintE("Font bank (0 or 1) [0]:")
-  InputMD(0,response,1)
+  ; Allow room for the typed digit and ATASCII end-of-line.
+  InputMD(0,response,48)
   bank=0
   IF response(0)>0 AND response(1)='1 THEN
     bank=1

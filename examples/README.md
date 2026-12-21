@@ -13,9 +13,12 @@ game development: they don't edit files or depend on Mapmaker's SCROLL.OBJ.
 
 **Status:** initial development prototypes. Python parsing, raster rendering,
 camera math, fixture validation, and DOS 2.0S ATR round-trip verification pass
-host-side tests. The three native viewers have not yet been compiled or run on
-the Atari or Altirra; their ANTIC timing and toolchain compatibility still need
-testing. The Python interactive viewer was successfully run and scrolled by
+host-side tests. Bill compiled and ran the Action! prototype in an Atari
+environment and confirmed loading the 48 × 48 test map and advancing past
+the font file prompt. Entering bank 0 initially triggered CIO Error 137
+(truncated record); v0.1.1 widens the input buffer and awaits a retest.
+Action! scrolling, FastBasic and assembly compilation/runtime, and ANTIC
+timing still need verification. The Python interactive viewer was successfully run and scrolled by
 Bill Lange on Windows with Python 3.14 and pygame-ce (December 20, 2026).
 Gamepad-specific testing and compatibility with original APX maps are still
 pending. No native XEX binaries are claimed or included.
@@ -58,7 +61,9 @@ R
 ```
 
 Enter D2:TEST.MAP and D2:TEST.SET when asked. Select bank 0. Joystick 1
-pans; fire exits. The filename defaults are the original APX filenames
+pans; fire exits. If v0.1 reports Error 137 at the font bank prompt, use
+v0.1.1 (the input buffer now has room for the digit and end-of-line),
+recompile, and retest. The filename defaults are the original APX filenames
 D:DEMO.MAP and D:ALLPRPS.SET.
 
 ## FastBasic
