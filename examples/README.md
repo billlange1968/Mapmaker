@@ -15,9 +15,11 @@ game development: they don't edit files or depend on Mapmaker's SCROLL.OBJ.
 are confirmed by Bill Lange (December 20, 2026). Python runs on Windows with
 Python 3.14 and pygame-ce. Action! runs in Altirra/x64 4.40, XL ATOS NTSC / 64K,
 using H:TEST.MAP and H:TEST.SET and keyboard arrows mapped to joystick 1.
-The original bank prompt reported CIO Error 137; v0.1.1 increases the input buffer,
-and Bill subsequently reported successful scrolling. Diagonal/boundary/fire-exit,
-physical joystick and original APX map tests remain pending. FastBasic and
+The original bank prompt reported CIO Error 137; v0.1.1 increases the input buffer.
+On December 21, Bill confirmed v0.1.1 scrolls in all eight directions, reaches
+all four map corners, and scrolls smoothly without visible flicker. This is the
+tested Action! baseline. Fire-exit/display restoration, bank 1, physical joystick
+and original APX map tests remain pending. FastBasic and
 6502 assembly compilation and runtime testing remain pending. Python parsing,
 raster rendering, camera math, fixture validation and DOS 2.0S ATR round-trip
 verification pass host-side checks. No native XEX binaries are included.
@@ -63,6 +65,23 @@ Enter D2:TEST.MAP and D2:TEST.SET when asked. Select bank 0. Joystick 1
 pans; fire exits. In Altirra, map the keyboard arrows to joystick 1 and
 use H:TEST.MAP and H:TEST.SET if the files are served by the host device.
 Bill successfully tested this configuration with the 48 × 48 test map.
+
+### Action! v0.1.1 tested baseline (December 21, 2026)
+
+| Test | Result |
+| --- | --- |
+| Load TEST.MAP and TEST.SET through H: | Passed |
+| Custom glyphs and map colors | Passed |
+| Horizontal and vertical movement | Passed |
+| Four diagonal directions using simultaneous arrow keys | Passed |
+| Reach all four corners of the test map | Passed |
+| Smooth scrolling with no visible flicker | Passed |
+| Fire-button exit and display restoration | Pending |
+| Bank 1 and physical joystick | Pending |
+| PAL, original APX maps, and real hardware | Pending |
+
+These are manual results reported by Bill Lange in Altirra/x64 4.40,
+XL ATOS NTSC / 64K; they do not establish timing on all Atari hardware.
 
 If v0.1 reports Error 137 at the font bank prompt, use v0.1.1 and
 recompile (the input buffer now has room for the digit and end-of-line).
