@@ -1,5 +1,158 @@
 # APX Mapmaker viewer examples
 
-Companion source examples for reading and scrolling maps created with APX Mapmaker in Action!, FastBasic, 6502 assembly (MADS), and Python.
+Four original read-only examples for using files created with Stephen W. Hall's
+APX Mapmaker (APX-20144). These are companion programs for experimentation and
+game development: they don't edit files or depend on Mapmaker's SCROLL.OBJ.
 
-These read-only examples share the original MAP/SET format. The native versions are development prototypes pending hardware/emulator testing.
+| Language | File | Target |
+| --- | --- | --- |
+| OSS Action! | [mapview.act](mapview.act) | Atari 8-bit |
+| FastBasic | [mapview.bas](mapview.bas) | Atari 8-bit |
+| 6502 assembly (MADS) | [mapview.asm](mapview.asm) | Atari 8-bit |
+| Python 3.10+ | [mapview.py](mapview.py) | Modern desktop or CLI |
+
+**Status:** initial development prototypes. Python parsing, raster rendering,
+camera math, fixture validation, and DOS 2.0S ATR round-trip verification pass
+host-side tests. The three native viewers have not yet been compiled or run on
+the Atari or Altirra; their ANTIC timing and toolchain compatibility still need
+testing. The Python interactive window also needs a pygame/gamepad smoke test.
+No native XEX binaries are claimed or included.
+
+## Shared file format
+
+MAP bytes 0 and 1 are width and height, bytes 2–6 are COLPF0, COLPF1,
+COLPF2, COLPF3, COLBK. The rest of the file is width × height bytes of
+row-major ANTIC 6/7 screen codes. The low 6 bits select one of 64 glyphs
+and the upper 2 bits select one of the four text colors. Width is even,
+22 to 128; height is 13 to 255; maximum map area is 8192 characters.
+
+The matching SET supplies 128 glyphs at eight bytes apiece. A viewer
+selects bank 0 or 1 (64 glyphs each). The MAP does not identify its font
+or font bank. A custom font must be selected manually.
+
+See the repository's main Mapmaker documentation for the original
+file format specification.
+
+## Test data
+
+- `TEST.MAP`: original 48 × 48 diagnostic map, 2311 bytes total.
+- `TEST.SET`: original 1024-byte font with trees, mountains, paths, water,
+  buildings and a solid border. Bank 1 swaps the tree and mountain glyphs.
+- `MAPVIEW.ATR`: **nonbootable** DOS 2.0S single-density data disk containing
+  MAPVIEW.ACT, MAPVIEW.BAS (both ATASCII line endings), TEST.MAP and TEST.SET.
+  Boot your own DOS first, then mount this disk in D2:. No ROM or DOS
+  binaries are distributed.
+- `make_fixture.py` and `make_atr.py`: reproducible test asset builders.
+- `test_mapview.py`: host-side unit tests.
+
+## Action!
+
+With a 48K+ Atari and Action! cartridge, boot a compatible DOS, mount
+MAPVIEW.ATR as D2:, then compile from the Action! monitor:
+
+```
+C "D2:MAPVIEW.ACT"
+R
+```
+
+Enter D2:TEST.MAP and D2:TEST.SET when asked. Select bank 0. Joystick 1
+pans; fire exits. The filename defaults are the original APX filenames
+D:DEMO.MAP and D:ALLPRPS.SET.
+
+## FastBasic
+
+Use FastBasic 4.7+ (integer IDE or compiler), 48K+ RAM, and boot DOS.
+Mount MAPVIEW.ATR in D2:. In the IDE press Ctrl-L and load
+D2:MAPVIEW.BAS, then Ctrl-R to run. Ctrl-W compiles an executable.
+The same file may also be compiled with the FastBasic cross compiler.
+Enter D2:TEST.MAP, D2:TEST.SET, bank 0. Joystick 1 pans; fire exits.
+On a small-memory setup, compile from disk or use the modern cross compiler
+rather than keeping the full IDE, source, and large arrays in RAM.
+
+## Assembly
+
+Install the MADS assembler on your host, then build:
+
+```sh
+mads mapview.asm -o:mapview.xex
+```
+
+Boot DOS with BASIC and other cartridges disabled, then run the resulting
+binary from DOS. This source expects a 48K+ machine with DOS MEMLO at or
+below $2000, standard OS shadows/IOCBs, an available IOCB 1, and free
+RAM $2000–$6FFF. It uses $CB–$CE for scratch and saves/restores those bytes.
+Avoid memory-resident utilities or custom DOS configurations that occupy that
+workspace. Mount MAPVIEW.ATR as D2: and use the default filenames, or enter
+other complete CIO filenames. Select the matching font bank.
+
+## Native display design
+
+All three Atari programs use ANTIC Mode 7, 20 visible columns and 12
+main character rows. They use 24-byte horizontal fetches with padded
+32-byte rows, a thirteenth row for the vertical-scroll edge, and LMS
+instructions for each row. ANTIC's horizontal and vertical scrolling
+registers are updated during the blanking interval. Each tile spans
+8 color clocks and 16 scan lines; the camera steps horizontally by one
+color clock and vertically by two scan lines. It is bounded to the map
+edges. The inactive viewport is refreshed only when the coarse tile
+coordinates change. The native display can show one extra guard scanline
+at the bottom due to ANTIC's terminal vertical-scroll mode line.
+
+The Action! and FastBasic sources dynamically align buffers and font
+within reserved arrays; the assembly version uses fixed addresses.
+On normal fire-button exit, the prior OS display settings are restored.
+These routines reserve CIO channel 1. Reset may be required if a program
+is interrupted via BREAK while it owns the display.
+
+## Python
+
+For metadata, no dependencies are required:
+
+```sh
+python mapview.py TEST.MAP --info
+```
+
+Render the entire map to a portable pixmap, no GUI required:
+
+```sh
+python mapview.py TEST.MAP TEST.SET --ppm preview.ppm
+```
+
+To view/scroll interactively with the keyboard or a connected USB controller:
+
+```sh
+python -m pip install -r requirements.txt
+python mapview.py TEST.MAP TEST.SET --scale 3
+```
+
+Arrow keys/WASD or the first gamepad's left stick/D-pad pan the map.
+Escape or gamepad button 0 exits. Use `--bank 1` for the second font bank,
+`--fps 50` for a PAL-like update rate, and `--palette atari.act` for a
+user-supplied raw 768-byte (256 × RGB) palette. The default palette is
+illustrative, not a calibrated rendering of an Atari video signal.
+
+## Verification and development
+
+```sh
+python -m unittest -v
+python make_fixture.py
+python make_atr.py
+```
+
+Suggested first emulator tests for each native language:
+
+1. Compile, load TEST.MAP/TEST.SET, confirm the initial top-left view.
+2. Pan right, down, diagonally, back to top-left and toward bottom-right.
+3. Confirm the colors/glyphs, both banks, no wrap, and no coarse/fine jumps.
+4. Try original DEMO.MAP/ALLPRPS.SET and maps at the min/max dimensions.
+5. Test missing/truncated files and a normal fire-button exit.
+6. Compare Action!, FastBasic and assembly screen captures for the same viewport.
+
+## References
+
+- [APX Mapmaker documentation](../README.md)
+- [OSS Action! Reference Manual](https://www.noniandjim.com/Jim/atari/ACTION_Reference_Manual-Def_Ed.pdf)
+- [FastBasic language manual](https://github.com/dmsc/fastbasic/blob/master/manual.md)
+- [Mad-Assembler documentation](https://mads.atari8.info/mads_eng.html)
+- [ANTIC fine scrolling tutorial](https://www.playermissile.com/scrolling_tutorial/index.html)
+- [Atari DOS 2.0S format](https://github.com/jhallen/atari-tools/blob/master/readme.md#filesystem-format)
